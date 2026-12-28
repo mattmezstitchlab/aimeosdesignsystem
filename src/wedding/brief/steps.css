@@ -1,0 +1,45 @@
+.w-book .vows{width:min(88%,1130px);--shade:white}
+.vow-strip,.vow-strip>div,.vow-strip button{display:flex;align-items:center;gap:10px}.vow-strip{background:white;box-shadow:inset 0 0 0 1px var(--line);border-radius:14px;margin:18px 0 0;justify-content:space-between;flex-wrap:wrap;padding:7px 20px;font-size:14px;color:var(--ink)}.vow-strip button{min-height:38px;gap:7px;padding-inline:8px}.vow-strip button:hover{text-decoration:underline}
+@media(max-width:800px){.vow-strip{padding:12px 10px 7px;gap:2px}.vow-strip>div{width:100%;justify-content:space-between;gap:3px}.vow-strip button{font-size:12px;padding-inline:1px}.vow-strip button svg.lucide{display:none}}
+.vow-couple,.vow-couple small,.vow-actions,.vow-person,.vow-saved,.vow-review button{display:flex;gap:12px;align-items:center}
+.vow-couple{gap:10px;font-size:clamp(16px,1.24vw,19px);line-height:1.2;font-weight:450}
+.vow-couple img{border-radius:50%;width:30px;height:30px;object-fit:cover;flex:none}.vow-couple>svg{flex:none;width:20px}
+.app .vows .vow-couple small{font-size:14px;gap:7px;border-left:1px solid #cdcdcd;padding-left:14px;margin-left:4px;font-weight:400}.vow-couple small svg{width:15px;flex:none}
+.vows .use-paper.start-guidance{padding:clamp(16px,2.6vh,30px) 2%;margin:clamp(18px,3vh,35px) 0 10px;background:radial-gradient(#13171321 .72px,transparent .88px) center/16px 16px,white;border-radius:0}
+.vows .start-list .start-progress,.vows .start-list progress,.vows .start-list li .step-long,.app .vows .start-list li button small{display:none}
+.vows .start-list ol{display:grid;grid-template-columns:1fr 1fr 1fr 1fr}
+.vows .start-list li{min-width:0;position:relative;--token:clamp(65px,9.3vh,92px)}.vows .start-list li+li{border:none}
+.vows .start-list li:not(:last-child):before{position:absolute;content:'';top:calc(var(--token) / 2);left:50%;width:100%;height:1px;background:var(--ink);pointer-events:none;z-index:-1}
+.vows .start-list li>button{flex-direction:column;padding:0;gap:10px;font-size:16px;line-height:1.2;text-align:center;border-radius:7px}
+.vows .start-list li .ds-vector{width:var(--token)!important;height:var(--token)!important;background:white;border-radius:50%}
+.vows .start-list li button b.step-short{font-weight:425;display:block}
+.vows .start-list li [aria-current] .ds-ring{fill:#f1f1ef}.vows .start-list li [aria-current] b.step-short{font-weight:640;text-decoration:underline;text-underline-offset:4px}
+.vows .start-list li button:hover .ds-ring{fill:#f1f1ef}
+.w-book .start-list li .ds-symbol>svg.lucide{display:block;width:24px;height:24px}.vow-links{display:flex;align-items:center;gap:4px 16px;justify-content:space-between;flex-wrap:wrap}.vow-links .book-text{color:var(--ink)}
+.vow-body{padding:7px 0;min-width:0}.vow-body .book-form label{font-weight:530}
+.w-book .vow-body p{font-size:16px;color:var(--ink);max-width:90ch}.vow-body .book-form{gap:17px 21px;margin:18px 0}
+.vow-person{align-items:flex-end;margin:18px 0}.vow-person label{min-width:0;flex:1}.vow-person .book-chip{min-height:44px;padding-inline:13px;white-space:nowrap}
+.w-book .vow-body :is(input:not([type=checkbox]),select){display:block;background:white;border:1px solid #ccc;border-radius:11px;padding:11px 12px;min-height:47px;width:100%;font-size:16px;font-weight:430;color:var(--ink);min-width:0;text-overflow:ellipsis}
+.vow-entry label{display:grid;gap:6px;min-width:0;font:500 14px/1.4 'DM Sans',sans-serif;color:var(--muted)}.vow-entry fieldset{min-width:0}.vow-entry .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.vow-entry form.column{gap:12px;margin-block:15px}.vow-entry button.btn{min-height:44px;color:var(--ink);background:var(--shade);border:1px solid #ccc;font-size:14px}.vow-entry button.btn:hover{background:var(--soft)}.vow-entry small{display:block;margin-top:6px}
+.vow-entry:has(form)+.vow-unsaved{font-size:14px}.vow-entry:has(form):has(input:valid:required) button.btn{color:white;background:var(--ink)}.vow-entry:has(form):has(input:valid:required) button.btn:hover{background:#292929}
+.vow-entry .list-block{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,.7fr);align-items:center;border:none;gap:12px;margin:0 0 6px;padding:0}.vow-entry .list-block select{max-width:100%;border:1px solid #ccc}.vow-entry .list-block b{color:var(--ink);font-size:14px}
+.app .w-book .vow-body .vow-saved{color:var(--ink);font-size:14px;gap:7px}.vow-saved svg{width:17px;flex:none}.vow-body .vow-more{margin-top:6px;text-decoration:underline;text-underline-offset:3px}.vow-unsaved button{margin-left:12px}
+.vow-totals{display:flex;align-items:center;justify-content:space-between;gap:0 12px;flex-wrap:wrap;margin-block:15px;padding:14px 17px;background:var(--shade);box-shadow:inset 0 0 0 1px var(--line);border-radius:9px;font-size:15px;line-height:1.6}.vow-totals span{display:block;color:var(--ink);font-size:14px}
+.vow-actions{margin:22px 0 14px;padding-top:21px;border-top:1px solid var(--line);justify-content:space-between}.vow-actions .ink-button{margin-left:auto;align-self:center;padding:14px 25px;background:var(--ink);font-size:15px}.vow-actions .ink-button:hover:not(:disabled){background:#292929}.vow-actions .ink-button:disabled{opacity:.52}
+.app .w-book .vow-body .vow-note{font-size:13px;color:var(--muted);line-height:1.52}
+.vow-review{margin-block:16px}.vow-review button{width:100%;padding:12px 0;text-align:left;border-block-start:1px solid var(--line)}.vow-review b{margin-left:auto;text-align:right}.vow-review small{display:block}.vow-review button:hover{color:var(--ink);text-decoration:underline}
+@media(min-width:801px) and (max-height:835px){
+ .vows .use-paper.start-guidance{padding:14px 2%;margin:16px 0 7px}.vows .start-list li{--token:60px}.vows .start-list li>button{gap:6px;font-size:15px}.vow-body{padding-top:3px}.vow-totals{margin-block:13px;padding-block:10px}.vow-person{margin-block:14px}.vow-actions{padding-top:15px;margin:15px 0 11px}.vow-review{margin-block:9px}.vow-review button{padding-block:8px}.vow-body p{margin-block:7px}.vow-body .book-form{gap:12px 18px;margin:12px 0}
+}
+@media(max-width:965px){.w-book .vows{width:92%}.vow-layout{gap:25px}.vows .start-list li>button{padding-inline:6px}.vow-person{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}.vow-person .book-field{display:contents}.vow-person .book-field select{grid-area:2/1/3/-1}.vow-person .book-chip{grid-area:1/2;min-height:36px}.vow-person{align-items:center;font-size:14px;color:var(--muted)}}
+@media(max-width:800px){
+ .vow-couple{gap:8px;font-size:15px}.app .vows .vow-couple small{margin:0;font-size:12px;padding-left:8px;gap:6px}.vow-couple img{width:25px;height:25px}
+ .vows .use-paper.start-guidance{padding:15px 1%;margin:19px 0 5px}
+ .vows .start-list ol{grid-template-columns:.9fr .9fr 1.3fr .8fr}.vows .start-list li{--token:clamp(44px,12.7vw,67px)}
+ .vows .start-list li>button{gap:7px;font-size:clamp(12px,3.3vw,15px)}
+ .large .vows .start-list li b.step-short{font-size:13px}.vow-strip>div{flex-wrap:wrap}.vow-strip button{padding:2px 0}
+ .vow-body{padding-top:15px}.app .w-book .vow-body h2{font-size:33px}.vow-step{font-size:10px;margin-bottom:4px}.w-book .vow-body p{font-size:14px;line-height:1.45;margin:7px 0 12px}.vow-body .book-form{margin:14px 0;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.vow-body .book-form label{gap:4px;font-size:13px}.vow-totals{margin:12px 0;font-size:14px;padding:11px 13px}.vow-totals span{font-size:13px}.vow-person{margin:10px 0 14px}.vow-entry label{font-size:13px}
+ .vow-actions{margin:14px 0 10px;padding-top:14px;gap:7px;flex-wrap:wrap}.vow-actions .ink-button{font-size:14px;padding:12px 16px;min-height:46px}.vow-review button{font-size:14px;padding:9px 0;gap:8px}.vow-review b{max-width:45%}.app .w-book .vow-body .vow-note{font-size:12px}
+}
+@media(max-width:490px){.vow-body .book-form{grid-template-columns:1fr}.vow-top{gap:4px}.vow-person .book-chip{padding:7px 12px}.vow-person{margin-top:8px}.vow-links{gap:6px}.vow-couple{margin-bottom:9px}.vow-layout{margin-top:12px}.vow-body{padding-top:11px}.vow-body .vow-more{margin-top:0}.vow-body .vow-saved{margin:5px 0}.vow-actions{margin-top:8px}.vow-entry .two{gap:9px}.vow-entry .list-block{margin:0}.vow-actions .book-text{font-size:12px}.vow-actions .ink-button{gap:7px;padding-inline:13px}.vow-step{letter-spacing:.12em}}
+@media(max-width:360px){.vow-top span,.vows .vow-top button{font-size:11px}.vow-top span svg{display:none}.vows .start-list li>button{font-size:11px}.vow-actions .ink-button{padding-inline:10px}}

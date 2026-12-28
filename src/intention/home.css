@@ -1,0 +1,69 @@
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 900;font-display:swap;src:url('/mariage/playfair-italic.woff2') format('woff2')}
+.start-home h1 em{font-style:normal;color:inherit}
+.start-scene{--inset:clamp(22px,2.7vw,48px);display:flex;align-items:center;min-height:clamp(235px,min(39.5vh,26vw),427px);margin-top:clamp(22px,6vh - 22px,50px);padding:52px var(--inset) 32px}
+.start-scene .use-legend{position:absolute;top:21px;left:var(--inset)}
+.start-film{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;mask-image:linear-gradient(90deg,transparent 30%,#0002 38%,#000 61%)}
+.start-film video{display:block;width:70%;height:100%;margin-left:auto;object-fit:cover;object-position:46% 47%}
+.start-player{position:absolute;bottom:17px;right:17px;display:grid;place-items:center;width:39px;height:39px;background:white;color:#000;border-radius:50%}
+.start-player svg{width:15px;height:15px;fill:currentColor}.start-player:hover{transform:scale(1.07)}
+.start-scene>small{position:absolute;bottom:16px;right:20px}
+.start-wedding-demo{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:clamp(18px,3.1vh,34px) 14px;line-height:1.22}
+.start-wedding-demo img{width:clamp(48px,4.2vw,68px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.start-wedding-demo span{font-weight:580;letter-spacing:-.037em;font-size:clamp(20px,1.84vw,32px)}
+.app .start-wedding-demo small{display:block;margin-top:5px;font-size:14px;font-weight:390;letter-spacing:-.01em;color:inherit}
+.start-wedding-demo b{grid-column:1/-1;justify-self:start;display:flex;align-items:center;gap:12px;padding:12px 17px;font-size:15px;letter-spacing:-.015em;font-weight:490;border-radius:9px;border:1px solid #c8cac5;background:white}
+.start-wedding-demo svg{width:17px;height:17px}.start-wedding-demo:hover b{border-color:var(--ink)}.start-wedding-demo:hover svg{transform:translate(1px,-1px)}
+.start-label{display:block;margin:clamp(20px,6vh - 24px,54px) 0 10px;font-weight:545;font-size:16px;letter-spacing:-.02em}
+.start-input textarea{field-sizing:content;width:100%;resize:none;min-width:0;min-height:55px;max-height:10em;outline:none!important;letter-spacing:-.01em;background:white;padding:15px 48px 14px 51px;border:1px solid #cccfca;border-radius:9px;line-height:1.45;font-size:16px;scrollbar-width:thin}
+.start-input textarea:focus{border-color:#191a18;box-shadow:0 0 0 2px #12171112}
+.route-accueil .start-input textarea{color:var(--ink);-webkit-text-fill-color:var(--ink);caret-color:var(--ink);opacity:1}
+.start-home .start-input textarea::placeholder,.start-home .start-fields input::placeholder{opacity:1;color:var(--ink);-webkit-text-fill-color:currentColor;font-weight:400}
+.start-input textarea::selection{color:var(--ink);background:#ddd}
+.start-clear{display:grid;place-items:center;position:absolute;right:7px;width:36px;height:36px;border-radius:50%;color:var(--ink)}.start-clear svg{width:17px}.start-clear:hover{background:#0001}
+.start-links,.start-examples,.start-examples button{display:flex;align-items:center;gap:10px}
+.start-links{justify-content:space-between;flex-wrap:wrap;margin-top:18px}.start-examples{flex-wrap:wrap}
+.start-examples button{gap:8px;justify-content:center;min-height:38px;border-radius:30px;padding:0 15px;background:white;border:1px solid var(--line);color:var(--ink);font-size:14px;font-weight:450;letter-spacing:-.012em;white-space:nowrap}
+.start-examples button svg.lucide{width:16px;height:16px;stroke-width:1.6}.start-examples button:hover{border-color:currentColor}
+.start-wait{display:inline-block;width:18px;height:18px;border-radius:100%;border:1px solid;border-right-color:transparent;animation:entry-turn .8s infinite linear}@keyframes entry-turn{to{transform:rotate(360deg)}}
+.start-list .step-short{display:none}.start-guidance .hyp-choices.start-specific{margin:0 0 14px;gap:8px}.start-guidance .start-specific button+button{margin:0}
+.start-builder-route{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px 4px;font-size:13px;color:var(--muted)}.start-builder-route b{color:var(--accent);font-weight:550}.start-builder-route p{font-size:15px;line-height:1.45;color:var(--text)}
+.rail .start-builder-route .builder-question{width:100%;margin-bottom:6px}.builder-section .start-builder{gap:14px}.start-builder .text-action{align-self:center}.start-builder .btn.outline{gap:10px}.start-builder .btn.outline img{width:31px;height:31px;border-radius:50%;object-fit:cover}
+@media(max-width:760px){.app:not(.zen) .studio:has(.kind-grid,.start-builder-route) .stage{order:1}.studio:has(.start-builder-route) .rail-body{padding-bottom:0}.start-builder .input input{font-size:16px}}
+.start-home [role=alert]{color:var(--ink);padding:6px 0;font-weight:580;font-size:14px}.start-home [role=alert] button{text-decoration:underline}
+.in-use .start-home .modal{width:min(94vw,530px);background:white;--ink:#000;--text:var(--ink);--muted:var(--ink);--line:#ddd;color:var(--ink);color-scheme:light}.start-home .modal .icon{color:var(--ink)}.start-home .modal .icon:hover{background:#f5f5f5}
+.start-ideas{display:grid;gap:5px}.start-ideas button{display:flex;align-items:center;gap:18px;text-align:left;padding:11px 16px;align-self:stretch;border-radius:16px;font-weight:560}.start-ideas button:hover{background:#f5f5f5}.start-ideas svg.lucide{width:21px;height:21px;color:var(--ink)}.start-ideas small{display:block;margin-top:2px}
+.start-review{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(14px,2.65vh,28px)}
+.start-review .start-guide{justify-self:start;margin-top:-13px}.start-quote{max-height:5.1em;overflow-y:auto;overflow-wrap:anywhere}
+.start-confirm,.start-local,.start-progress{display:flex;align-items:center;gap:12px}.start-confirm{justify-content:space-between}
+.start-review .start-preview{padding:clamp(16px,2.4vh,26px) clamp(15px,2.3vw,37px) 12px}
+.start-guide{display:flex;align-items:center;gap:9px;font-size:14px;line-height:1.3;color:var(--accent);font-weight:520;padding:5px 0}.start-guide:hover{text-decoration:underline;text-underline-offset:3px}.start-guide svg{width:17px;height:17px;flex:none}
+.start-fields{display:flex;gap:16px}.start-fields label{font-size:15px;display:grid;gap:7px;min-width:0;flex:1;font-weight:540}
+.start-fields :is(input,select){font-size:16px;font-weight:420;border:1px solid #cccfca;border-radius:9px;background:#fff;min-width:0;max-width:100%;padding:8px 13px;width:100%;height:50px;color:var(--ink)}
+.start-list{--muted:var(--ink);--ink:#000;--signal:var(--ink);min-width:0;color:var(--ink)}.start-progress{justify-content:space-between;font-size:15px}.start-progress b{font-weight:560}.start-progress span{color:var(--muted);font-size:13px}
+.start-list progress{margin:8px 0;appearance:none;border:0;display:block;width:100%;height:4px;overflow:hidden;border-radius:6px;color:var(--signal);background:var(--line)}.start-list progress::-webkit-progress-bar{background:var(--line)}.start-list progress::-webkit-progress-value{background:var(--signal)}.start-list progress::-moz-progress-bar{background:var(--signal)}
+.start-list li+li{border-top:1px solid var(--line)}.start-list li>:is(div,button){display:flex;align-items:center;text-align:left;gap:14px;width:100%;padding:9px 0;font-size:15px;line-height:1.35}.start-list li b{font-weight:560}.start-list li span{flex:1;min-width:0}.app .start-list li small{color:var(--muted);display:block;font-size:13px;line-height:1.35;margin-top:2px}.start-list li svg:last-child:not(.ds-vector){color:var(--muted);width:17px}.start-list li .ds-vector{flex:none;--ds-contour:.9px!important;--ds-construction:.52px!important}.start-list .ds-medallion>circle{fill:none}.start-list .ds-ring{stroke:var(--ink)}.start-list li button:hover b{text-decoration:underline;text-underline-offset:3px}.start-list li button:disabled{opacity:.76}
+.start-list .start-warning,.start-review>.start-warning,.app .start-local{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;color:var(--ink);background:#f5f5f5;padding:10px 12px;border-radius:12px;overflow-wrap:anywhere}
+.start-list .start-warning svg,.start-review>.start-warning svg{flex:none;margin-top:1px}.app .start-local{background:none;padding:0;justify-content:center;color:var(--muted);margin-top:-4px}.start-local svg.lucide{margin-top:2px;flex:none}
+.start-confirm .start-local{text-align:left;justify-content:start;margin:0;max-width:45ch}
+.start-space{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,1fr);align-items:start;gap:4%;padding:34px 0}
+.start-profile{padding:24px;display:grid;justify-items:center;gap:clamp(18px,4vh,42px)}.start-profile .use-legend{justify-self:start}.start-profile>svg{width:100%;display:block}
+.start-guidance{padding:22px;min-width:0;color:var(--ink);background:white;border:1px solid var(--line);border-radius:9px}.start-space .start-guidance{padding:0;border:0}.start-guidance .start-progress{font-size:18px}.start-guidance li>button{padding-block:14px}.start-guidance button+button{margin-left:12px}.w-book .start-guidance .start-brief{font-size:14px;margin:0 0 16px}.start-add-image{margin-top:10px}
+.start-other{border-top:1px solid var(--line);padding-top:24px}.w-book .start-other h2{font-size:21px}.start-other .hyp-choices{margin-top:12px}.start-other .row-btn{color:var(--ink);width:auto;border-color:var(--line)}.start-other .row-btn:hover{background:var(--soft)}
+.w-book .book-placeholder.start-add-image{min-height:46px;flex-flow:row wrap;gap:5px 9px;width:100%;padding:10px 14px;border-radius:9px}.start-guidance+.book-gallery{margin-top:18px}.start-other .wedding-choice{max-width:none;padding-top:0}
+.contrast .start-home{--line:#838383}.contrast .start-examples button{border-color:currentColor}.large .start-examples button,.large .start-list li b{font-size:17px}.app.large .start-list li small{font-size:16px}
+@media(max-height:830px){.start-review{gap:16px}.start-review .start-list li>div{padding:6px 0}.start-review .start-guide{margin-top:-8px}}
+@media(max-width:1100px){.start-examples{gap:7px}.start-examples button{padding-inline:11px;gap:6px;font-size:13px}.start-film{mask-image:linear-gradient(90deg,transparent 32%,#0002 42%,#000 68%)}.start-film video{width:64%;object-position:50% center}}
+@media(max-width:870px){.studio .rail .builder-section button.return-book{top:0}.start-space{gap:26px}.start-guidance{padding:22px 16px}.start-guidance .start-progress{font-size:16px}}
+@media(max-width:760px){.start-space{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:24px}.start-profile{padding:17px}.start-profile>svg{max-width:320px}.start-guidance li>button{padding-block:10px}}
+@media(max-width:660px){
+ .start-scene{--inset:18px;margin-top:20px;min-height:clamp(178px,23svh,230px);padding-block:38px 22px}.start-scene .use-legend{top:13px}
+ .start-wedding-demo{gap:12px;grid-template-columns:1fr;max-width:47%}.start-wedding-demo img{display:none}.start-wedding-demo span{font-size:19px;text-wrap:balance}.app .start-wedding-demo small{font-size:12px}
+ .start-wedding-demo b{font-size:13px;gap:4px;padding:8px 9px}.start-wedding-demo svg{flex:none;width:15px;height:15px}
+ .start-film video{width:58%;object-position:46% center}.start-film{mask-image:linear-gradient(90deg,transparent 42%,#0001 46%,#000 69%)}.start-player{width:33px;height:33px;bottom:11px;right:11px}
+ .start-label{margin:18px 0 8px}.start-input textarea{padding:13px 41px 13px 45px;min-height:51px}.start-links{gap:8px;justify-content:center;margin-top:13px}
+ .start-confirm{flex-direction:column-reverse;align-items:stretch}.start-confirm .start-local{align-self:center}
+ .start-home .modal{padding:18px}.start-ideas button{gap:14px;padding:8px}.start-fields{gap:10px}.start-fields label{font-size:13px}.start-fields :is(input,select){padding-inline:9px;height:46px}
+ .start-progress{font-size:14px}.start-progress span{font-size:12px}.start-list li>:is(div,button){font-size:14px;gap:11px}.app .start-list li small{font-size:12px}.start-continue{font-size:15px}.start-list .start-warning,.app .start-local{font-size:12px}
+}
+@media(max-width:535px){.start-examples{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}.start-examples button{font-size:14px;min-height:40px}.start-links .start-guide{padding-bottom:10px}}
+@media(max-width:370px){.start-scene{--inset:13px}.start-wedding-demo span{font-size:17px}.start-examples button{padding-inline:7px;font-size:13px}.start-progress b{font-size:13px}.start-progress span{font-size:11px}.start-review .start-continue{font-size:14px;gap:7px}}

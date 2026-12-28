@@ -1,0 +1,93 @@
+.theatre{height:100dvh;display:grid;grid-template-rows:70px minmax(0,1fr);background:radial-gradient(ellipse at 50% 43%,#191c2c88,transparent 61%),#090a0f;color:#eff1fa;isolation:isolate;overflow:hidden}
+.screen-top,.trace-picker,.screen-utilities,.projection-title,.observation,.trace-transport,.collective-caption,.trace-transport label,.trace-words{display:flex;align-items:center;justify-content:center}
+.screen-utilities{position:fixed;right:clamp(15px,2.6vw,50px);top:15px;gap:9px;z-index:25}
+.screen-utilities .icon{height:40px;width:40px}
+.screen-top{min-width:0}
+.screen-top .screen-nav button{gap:9px;padding:0 17px;height:36px;font-size:14px}
+.screen-nav .lucide{height:17px;width:17px}
+.theatre .public-stage{min-height:0;display:grid;grid-template-rows:30px minmax(0,1fr) auto;gap:8px;padding:0 20px clamp(14px,2.5vh,34px);overflow:auto;overscroll-behavior:contain}
+.public-stage .wheel-area{position:relative;width:100%;height:100%;min-height:0;align-self:center;padding:0;container-type:size}
+.public-stage .wheel{width:min(95cqw,97cqh,980px)}
+.public-stage .wheel.with-gates{width:min(96cqw,83cqh,865px);transform:translateY(9%);margin:0}
+.public-stage .wheel.with-gates .gateway,.public-stage .wheel.with-gates .gate-name{color:#d3daee}
+.projection-title,.trace-picker,.observation p,.trace-words p,.collective-caption{font-size:clamp(13px,1.04vw,16px);font-weight:420;color:#c4cada;line-height:1.45;letter-spacing:-.012em;text-align:center}
+.observation,.trace-words{flex-direction:column;gap:5px}
+.observation strong,.trace-words h2{font-size:clamp(19px,1.6vw,26px);font-weight:500;line-height:1.2;letter-spacing:-.037em;color:#fff;text-align:center}
+.trace-words small{color:var(--accent);font-size:13px;letter-spacing:.04em}
+.trace-words p{min-height:1.45em;max-width:840px}
+.trace-caption,.collective-transport{display:grid;justify-items:center;gap:9px;min-width:0}
+.trace-transport{gap:10px;max-width:100%;flex-wrap:wrap}
+.trace-transport label{font-size:14px;gap:10px;color:#e2eaff;font-variant-numeric:tabular-nums}
+.trace-transport .text-action,.observation .text-action{font-size:14px}
+.trace-transport input{width:clamp(78px,12vw,160px);accent-color:var(--accent)}
+.trace-picker select{background:#0f1017;border:1px solid #ffffff27;font-size:14px;color:#f1f3ff;outline-offset:4px;height:35px;width:min(90vw,345px);padding:2px 10px;border-radius:10px}
+.theatre .flow-front{isolation:isolate;position:absolute;inset:0;margin:auto;display:grid;place-content:center;gap:clamp(15px,2.5svh,30px);width:min(84vw,850px,136cqh);font-size:15px;color:var(--accent)}
+.flow-front .capsule{width:min(84vw,850px,136cqh);pointer-events:none}
+.flow-front span{display:inline-flex;gap:8px;align-items:center;justify-content:center}
+.flow-front:hover span{text-decoration:underline;text-underline-offset:5px}
+.trace-picker{z-index:3}
+.trace-explanation b,.trace-explanation dt{color:#b7e3ff;font-size:14px;font-weight:510}
+.trace-explanation small{display:block;margin-top:6px;font-size:13px;color:#c6cad9}
+.trace-explanation dl>div{display:grid;grid-template-columns:23% 1fr;padding:13px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.collective-caption{flex-wrap:wrap;gap:8px;position:relative;z-index:2}
+.collective-caption details summary{color:var(--accent);cursor:pointer}
+.collective-caption details[open]{position:absolute;bottom:0;right:0;min-width:min(260px,88vw);border:1px solid var(--line);border-radius:16px;background:#13141c;display:grid;padding:16px;max-height:42dvh;overflow:auto}
+.collective-transport>.transport{width:min(780px,100%);display:grid;grid-template-columns:minmax(270px,1fr) minmax(300px,1fr);gap:8px 20px;align-items:center}
+.collective-transport .transport input[type=range]{grid-column:2;grid-row:2;min-width:0}
+.collective-transport .day-filters{grid-column:1;grid-row:2;gap:0 10px}
+.collective-transport .day-filters button{font-size:12px;min-height:20px}
+.zen .theatre .story{height:100%;--reader:93px;min-height:0}
+.zen .theatre .reader{display:flex;justify-content:space-between;position:relative;bottom:0;gap:14px}
+.presented-story{display:grid;gap:5px;max-width:800px;min-width:0;line-height:1.36}
+.presented-story b{font-size:18px;letter-spacing:-.035em;font-weight:500}
+.presented-story span{color:#bcc7d9;font-size:14px}
+@media(max-width:760px){.presented-story b{font-size:15px}.presented-story span{display:none}}
+.zen .theatre .reader .reader-start,.zen .theatre .reader .scroll-invite{display:none}
+.zen .theatre .story-sheet{height:100%;min-height:0;grid-template-columns:1fr;grid-template-rows:1fr}
+.zen .theatre .story-sheet .product-floor{grid-area:1/1;width:100%;height:100%;align-self:center;justify-self:center}
+.zen .theatre .story .live-story{max-width:min(850px,95vw)}
+.zen .theatre .story .story-actions{display:none}
+.zen .theatre .story .hero,.zen .theatre .hero .product-floor{max-width:min(1240px,95vw);margin:auto}
+.zen .theatre .story .story-viewport{pointer-events:none}
+.zen .theatre .story .story-example,.zen .theatre .story .live-story>*:not(.btn){pointer-events:auto}
+.zen .theatre .story .live-story .btn{display:none}
+.zen .theatre .story-sheet .attached-skills{display:none}
+.zen .theatre .flow-stage .dial-tool[data-linked=false]:not(:focus-visible,:hover) .dial-key{opacity:.56}
+.zen .theatre .flow-stage .dial-tool[data-linked=false] .key-label{color:#afb4c1}
+.zen .theatre .flow-stage .dial-tool[data-linked=true] .key-label{font-weight:600}
+.zen .theatre .flow-stage .dial-tool[data-linked=true] .key-label:before{content:'↳ ';color:var(--accent)}
+.theatre .flow-stage .dial-board .spoke .network-ray{stroke-width:4;opacity:.93}
+.spoke .link-touch,.conduit .link-touch{pointer-events:stroke;cursor:pointer;stroke-width:28px;stroke:transparent;fill:none}
+.spoke:has(.link-touch:hover) .network-ray,.conduit:has(.link-touch:hover) .inlet{stroke-width:6px;filter:brightness(1.35)}
+.safe-share{font-size:14px;line-height:1.5;border-top:1px solid var(--line);padding-block:13px}
+.safe-share summary,.prism-panel summary{color:var(--accent);cursor:pointer}
+.safe-share>p,.safe-share label{margin-bottom:9px;margin-top:12px;color:#c9cfdf}
+.safe-share label{display:flex;align-items:flex-start;gap:9px}
+.safe-share input{margin-top:3px;width:17px;height:17px;accent-color:var(--accent);flex:none}
+.replay-entry.text-action{font-size:13px;display:flex;min-height:27px;margin-top:4px}
+@media(max-height:710px) and (min-width:761px){.theatre{grid-template-rows:57px minmax(0,1fr)}.screen-utilities{top:9px}.public-stage .wheel{width:min(101cqh,89vw)}.theatre .public-stage{gap:2px;padding-bottom:8px}.public-stage .wheel.with-gates{width:min(98cqw,82cqh)}.trace-words{gap:1px}.trace-caption,.collective-transport{gap:2px}}
+@media(max-width:760px){
+ .theatre{grid-template-rows:62px minmax(0,1fr)}
+ .screen-utilities{top:14px;right:7px;gap:1px}
+ .screen-utilities .icon{width:32px;height:34px}
+ .screen-top{justify-content:flex-start;padding:0 75px 0 9px}
+ .screen-top .screen-nav{gap:1px;padding:3px;flex:1;max-width:354px}
+ .screen-top .screen-nav button{flex:1;white-space:nowrap;min-width:0;font-size:clamp(11px,3.17vw,14px);height:33px;padding:0 7px}
+ .screen-top .screen-nav button:nth-child(2){flex:1.3}
+ .screen-top .screen-nav button svg{display:none}
+ .theatre .public-stage{padding:3px 8px 16px;grid-template-rows:38px minmax(min(103vw,390px),1fr) auto;gap:5px}
+ .theatre .wheel-area{max-height:none}
+ .public-stage .wheel{width:min(102cqw,97cqh)}
+ .theatre .wheel .key-label{font-size:clamp(10px,2.87cqw,14px)}
+ .public-stage .wheel.with-gates{width:min(98cqw,81cqh)}
+ .collective-transport>.transport{display:flex;max-width:400px;gap:10px;padding-inline:8px}
+ .collective-transport .day-filters,.collective-transport .time-view,.collective-transport .play-row{width:100%}
+ .collective-caption{font-size:13px}
+ .trace-caption{gap:12px;padding-inline:7px}
+ .trace-transport{gap:6px}
+ .trace-transport label{width:100%;order:4}
+ .trace-transport label input{width:52%}
+ .trace-words p{min-height:3em}
+ .trace-explanation dl>div{grid-template-columns:1fr;gap:3px}
+ .theatre .trace-caption .icon{height:38px;width:38px}
+}

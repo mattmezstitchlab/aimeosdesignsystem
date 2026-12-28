@@ -1,0 +1,44 @@
+/* Feuillets complémentaires : même papier, même corps et même grille que Ma capsule. */
+.in-use .use-book.journey{grid-template-columns:minmax(0,1fr)}
+.journey .course-screen{margin-left:-12px}
+.journey .course-screen svg{width:18px;height:18px}
+.journey .use-step>button{line-height:1.28}
+.journey .use-step>button svg{margin-left:auto;flex:none}
+.journey .use-step>button:hover b{text-decoration:underline;text-underline-offset:4px}
+.journey .use-step>button:disabled{cursor:not-allowed;opacity:.55}
+.journey .course-hint{margin:2px 0 7px calc(var(--node) + 14px);font-size:13px;line-height:1.42;font-weight:360;overflow-wrap:anywhere;text-wrap:pretty}
+.journey .use-pop .use-link[aria-current]{font-weight:610}
+.journey .use-scroll-main{min-width:0}
+.journey .course-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:17px}
+.journey .course-top .use-tag{margin:0;display:flex;gap:9px;font-size:12px;letter-spacing:.15em;font-weight:530;white-space:nowrap}
+.journey .course-top .use-orient{display:inline-flex;gap:9px;line-height:1.2}
+.journey .course-top .use-orient:hover{background:#f6f6f5}
+.app .journey .use-page.w-book{--serif:'Outfit DS','Inter Variable',sans-serif;--ink:#000;--accent:#000;--muted:#000;--focus:#000;--green:#000;--line:#dedfdc;--soft:#f6f7f4;font-family:inherit;min-height:0;letter-spacing:-.013em}
+.app .journey .use-page.w-book>.book-wrap{width:100%;margin:0;min-width:0}
+.app .journey .w-book :is(h1,h2,h3,.vow-entry label){font-family:inherit}
+.app .journey .w-book :is(h2,h3){font-weight:560}
+.app .journey .w-book p:not(.book-lightbox p),.journey .w-book .book-text{color:var(--ink)}
+.app .journey .use-title h1{font-family:inherit;font-size:clamp(44px,min(4.9vw,7.7vh),76px);letter-spacing:-.047em;line-height:1.04;font-weight:650;margin:clamp(10px,2.2vh - 6px,15px) 0;text-wrap:balance;outline:none!important}
+.app .journey .use-title>p{line-height:1.48;font-size:clamp(16px,min(1.23vw,2.02vh),19px);margin:0;font-weight:385;letter-spacing:-.012em}
+.journey .w-book .ink-button,.journey .w-book .hyp-toggle{border-radius:9px}
+.journey .w-book .ink-button:hover:not(:disabled){background:#292929}
+.journey .w-book :is(input,textarea,select):not([type=checkbox]):focus{border-color:#151515}
+.app.contrast .journey .use-page.w-book{--line:#828282}
+.app.large .journey .course-hint{font-size:15px}
+@media(max-width:1080px){.journey .course-screen{margin-left:-6px}.journey .use-top{gap:10px}.journey .use-top>nav{gap:7px}}
+@media(max-width:970px) and (min-width:901px){.journey .use-local,.journey .use-divider{display:none}}
+@media(max-width:900px){
+ .journey .pop-index .use-progress>span:before{content:'Étape affichée'}
+ .journey .use-mob{position:sticky;top:0;z-index:2;min-height:44px}
+ .journey .use-mob b{white-space:nowrap}
+ .journey .w-book [id]{scroll-margin-top:68px}
+}
+@media(max-width:660px){
+ .app .journey .use-title h1{font-size:clamp(32px,9.3vw,52px);margin:13px 0 11px;letter-spacing:-.05em}
+ .app .journey .use-title>p{font-size:16px}
+ .journey .course-top .use-tag{font-size:11px;gap:7px}
+ .journey .course-top .use-orient{font-size:13px;gap:7px;padding-inline:12px;min-height:34px;margin-block:-8px}
+ .journey .course-top .use-orient svg{width:16px;height:16px}
+ .journey .use-mob{gap:8px;font-size:14px}
+}
+@media(max-width:370px){.journey .use-top{gap:5px}.journey .course-screen{margin-left:0}.journey .use-mob{font-size:13px;gap:6px}.journey .use-mob b{font-size:12px}.journey .course-top .use-tag:before{width:16px;margin-right:0}.journey .course-top .use-orient{padding-inline:9px;gap:5px;font-size:12px}}
