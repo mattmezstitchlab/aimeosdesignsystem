@@ -1,0 +1,143 @@
+{
+  "name": "Matt Mez Sax",
+  "alt": "Matt Mez en veste cognac, lunettes bleues et saxophone alto",
+  "photo": "/identites/matt-mez-sax.webp",
+  "signature": "Matthieu Laurent Lecointre",
+  "intro": [
+    "À quel moment aimeriez-vous entendre les premières notes du saxophone ? À votre entrée, au milieu des conversations du cocktail ou quand la piste commence à se remplir ?",
+    "Je prépare avec vous les morceaux et les moments où jouer, en solo ou avec votre DJ."
+  ],
+  "rating": "5/5",
+  "recommendations": "100 %",
+  "reviews": [
+    {
+      "name": "Yoann",
+      "published": "16/11/2025",
+      "mark": "5",
+      "text": "À Saint-Éloi, à Hazebrouck, il a apprécié la disponibilité de Matt et le soin apporté aux choix musicaux.",
+      "source": "avis"
+    },
+    {
+      "name": "Charlène",
+      "published": "23/05/2024",
+      "mark": "4,8",
+      "text": "Le répertoire moderne a séduit les invités du cocktail.",
+      "source": "avis"
+    },
+    {
+      "name": "Alexandre",
+      "published": "05/11/2023",
+      "mark": "5",
+      "text": "Il se souvient de la piste remplie dès les premières notes.",
+      "source": "avis"
+    },
+    {
+      "name": "Kelly",
+      "published": "09/10/2023",
+      "mark": "5",
+      "text": "Le saxophone reste un souvenir marquant du vin d’honneur pour le couple et ses proches.",
+      "source": "avis"
+    },
+    {
+      "name": "Antoine",
+      "published": "14/06/2023",
+      "mark": "5",
+      "text": "Il salue la qualité de l’interprétation et l’accueil du public.",
+      "source": "avis"
+    },
+    {
+      "name": "Juliette",
+      "published": "13/06/2023",
+      "mark": "5",
+      "text": "Deux heures de musique au cocktail ont enthousiasmé les invités.",
+      "source": "avis"
+    },
+    {
+      "name": "Rachel",
+      "published": "28/04/2023",
+      "mark": "5",
+      "text": "Elle retient l’énergie donnée au début de la soirée.",
+      "source": "avis"
+    },
+    {
+      "name": "Virginie",
+      "published": "10/11/2022",
+      "mark": "4,8",
+      "text": "Pour elle, le cocktail reste un souvenir partagé particulièrement fort.",
+      "source": "avis"
+    }
+  ],
+  "scenes": [
+    {
+      "name": "La cérémonie",
+      "text": "Choisissons ensemble l’entrée, la signature ou la sortie. Un repère précis avec l’officiant permet de faire partir la musique au bon instant."
+    },
+    {
+      "name": "Le vin d’honneur",
+      "text": "Des reprises et des improvisations lounge pour accompagner les échanges, puis une montée progressive vers la fête."
+    },
+    {
+      "name": "La soirée",
+      "text": "Avec le DJ, préparons les transitions, les passages de sax en direct et le moment où inviter vos proches à danser."
+    }
+  ],
+  "proofs": {
+    "youtube": {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@mattmezsax",
+      "consulted": null
+    },
+    "scenes": {
+      "label": "Scènes de Mariage",
+      "url": "https://scenesdemariage.fr/prestataires/dj-musique-animation",
+      "consulted": null
+    },
+    "profil": {
+      "label": "Profil de l’artiste · LinkedIn",
+      "url": "https://fr.linkedin.com/in/matthieu-lecointre-37186611a",
+      "consulted": null,
+      "readerError": 999
+    },
+    "avis": {
+      "label": "Mariages.net",
+      "url": "https://www.mariages.net/musique-mariage/matt-mez-sax--e206799",
+      "consulted": "27 décembre 2026"
+    },
+    "couple": {
+      "label": "Site de mariage du couple",
+      "url": "https://www.mariagedesnouilles.net/prestataires?lang=fr",
+      "consulted": null
+    },
+    "lille": {
+      "label": "EditionSQSB · Le Club de Mediapart",
+      "url": "https://blogs.mediapart.fr/editionsqsb/blog/100420/le-saxophone-endiable-de-matt-mez-reveille-notre-humanite",
+      "consulted": null
+    },
+    "blommerie": {
+      "label": "Domaine de la Blommerie",
+      "url": "https://www.cedricnicolle.com/domaine-de-la-blommerie-ej/",
+      "consulted": null
+    },
+    "aunelle": {
+      "label": "Les Étables de l’Aunelle",
+      "url": "https://www.cedricnicolle.com/etables-de-l-aunelle/",
+      "consulted": null
+    },
+    "instagram": {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/mattmezsax/",
+      "consulted": null,
+      "readerError": 429
+    },
+    "threads": {
+      "label": "Threads",
+      "url": "https://www.threads.com/@mattmezsax",
+      "consulted": null
+    },
+    "autre": {
+      "label": "Troisième prix",
+      "url": null,
+      "consulted": null
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "version": 2,
+  "activeId": "demo-camille-gabriel",
+  "consent": false,
+  "weddings": [
+    {
+      "id": "demo-camille-gabriel",
+      "title": "Camille & Gabriel",
+      "dateISO": "2027-09-19",
+      "dateLabel": "Samedi 19 septembre 2027",
+      "place": "Domaine des Tilleuls · Provence",
+      "venueCapacity": 140,
+      "guestsTarget": 120,
+      "tableSize": 10,
+      "budgetEnvelope": 26000,
+      "vision": "Un mariage à notre image, chaleureux et simple. Cérémonie laïque en extérieur si la météo le permet. Prévoir une solution de repli pour les personnes à mobilité réduite.",
+      "accessibility": true,
+      "outdoor": true,
+      "weatherRisk": "noté",
+      "planB": "Salle intérieure du domaine, de plain-pied.",
+      "ceremonyStart": "16:00",
+      "curfew": "01:00",
+      "potGoal": 4000,
+      "potCollected": 1250,
+      "expenses": [
+        {
+          "id": "e1",
+          "name": "Lieu de réception",
+          "planned": 6800,
+          "committed": 6800,
+          "paid": 3400,
+          "note": "Forfait signé · ne suit pas le nombre d’invités",
+          "scalesWithGuests": false,
+          "flexible": false
+        },
+        {
+          "id": "e2",
+          "name": "Traiteur & boissons",
+          "planned": 9200,
+          "committed": 4600,
+          "paid": 2300,
+          "note": "Acompte versé · 76,67 € / couvert de départ",
+          "scalesWithGuests": true,
+          "flexible": false,
+          "unit": 76.66666666666667
+        },
+        {
+          "id": "e3",
+          "name": "Photo & vidéo",
+          "planned": 2400,
+          "committed": 1200,
+          "paid": 600,
+          "note": "Acompte de réservation",
+          "scalesWithGuests": false,
+          "flexible": false
+        },
+        {
+          "id": "e4",
+          "name": "Fleurs & décoration",
+          "planned": 1800,
+          "committed": 0,
+          "paid": 0,
+          "note": "Estimation · devis à demander",
+          "scalesWithGuests": false,
+          "flexible": true
+        },
+        {
+          "id": "e5",
+          "name": "Musique",
+          "planned": 1350,
+          "committed": 900,
+          "paid": 450,
+          "note": "DJ confirmé · options à préciser",
+          "scalesWithGuests": false,
+          "flexible": false
+        },
+        {
+          "id": "e6",
+          "name": "Tenues & beauté",
+          "planned": 2200,
+          "committed": 700,
+          "paid": 200,
+          "note": "Budget estimatif",
+          "scalesWithGuests": false,
+          "flexible": true
+        }
+      ],
+      "tasks": [
+        {
+          "id": "t1",
+          "title": "Valider le menu avec le traiteur",
+          "category": "Réception",
+          "due": "12 juin 2027",
+          "owner": "Camille",
+          "done": false,
+          "domain": "budget"
+        },
+        {
+          "id": "t2",
+          "title": "Choisir les tenues des témoins",
+          "category": "Cérémonie",
+          "due": "18 juin 2027",
+          "owner": "Gabriel",
+          "done": false,
+          "domain": "souvenirs"
+        },
+        {
+          "id": "t3",
+          "title": "Envoyer les faire-part",
+          "category": "Invités",
+          "due": "24 juin 2027",
+          "owner": "Camille & Gabriel",
+          "done": false,
+          "domain": "messages"
+        },
+        {
+          "id": "t4",
+          "title": "Confirmer la playlist du dîner",
+          "category": "Ambiance",
+          "due": "2 juin 2027",
+          "owner": "Gabriel",
+          "done": true,
+          "domain": "musique"
+        }
+      ],
+      "decisions": [
+        {
+          "id": "d1",
+          "title": "Cérémonie laïque dans le jardin",
+          "category": "Lieu",
+          "date": "26 mai 2027",
+          "status": "Validée",
+          "context": "Le jardin peut accueillir les invités. Le plan B intérieur reste disponible.",
+          "options": "Jardin · Salle intérieure · Mairie uniquement"
+        },
+        {
+          "id": "d2",
+          "title": "Menu végétarien pour tous les invités",
+          "category": "Traiteur",
+          "date": "Avant le 12 juin 2027",
+          "status": "À trancher",
+          "context": "Le choix change le devis et le service.",
+          "options": "Menu unique végétarien · Choix viande / végétarien"
+        },
+        {
+          "id": "d3",
+          "title": "Palette sauge & crème",
+          "category": "Ambiance",
+          "date": "18 mai 2027",
+          "status": "Validée",
+          "context": "Palette reprise sur la papeterie et les tables.",
+          "options": "Sauge & crème · Terracotta · Bleu nuit"
+        }
+      ],
+      "parties": [
+        {
+          "id": "p1",
+          "name": "Famille Camille",
+          "count": 28,
+          "confirmed": 22,
+          "declined": 2,
+          "tableId": "tb1",
+          "dietary": "2 sans gluten"
+        },
+        {
+          "id": "p2",
+          "name": "Famille Gabriel",
+          "count": 24,
+          "confirmed": 20,
+          "declined": 1,
+          "tableId": "tb2",
+          "dietary": ""
+        },
+        {
+          "id": "p3",
+          "name": "Amis communs",
+          "count": 32,
+          "confirmed": 18,
+          "declined": 0,
+          "tableId": "tb3",
+          "dietary": "1 végétarien strict"
+        },
+        {
+          "id": "p4",
+          "name": "Collègues & voisins",
+          "count": 12,
+          "confirmed": 6,
+          "declined": 0,
+          "tableId": "tb4",
+          "dietary": ""
+        }
+      ],
+      "tables": [
+        {
+          "id": "tb1",
+          "name": "Table 1",
+          "seats": 10
+        },
+        {
+          "id": "tb2",
+          "name": "Table 2",
+          "seats": 10
+        },
+        {
+          "id": "tb3",
+          "name": "Table 3",
+          "seats": 10
+        },
+        {
+          "id": "tb4",
+          "name": "Table 4",
+          "seats": 10
+        },
+        {
+          "id": "tb5",
+          "name": "Table 5",
+          "seats": 10
+        },
+        {
+          "id": "tb6",
+          "name": "Table 6",
+          "seats": 10
+        },
+        {
+          "id": "tb7",
+          "name": "Table 7",
+          "seats": 10
+        },
+        {
+          "id": "tb8",
+          "name": "Table 8",
+          "seats": 10
+        },
+        {
+          "id": "tb9",
+          "name": "Table 9",
+          "seats": 10
+        },
+        {
+          "id": "tb10",
+          "name": "Table 10",
+          "seats": 10
+        },
+        {
+          "id": "tb11",
+          "name": "Table 11",
+          "seats": 10
+        },
+        {
+          "id": "tb12",
+          "name": "Table 12",
+          "seats": 10
+        }
+      ],
+      "vendors": [
+        {
+          "id": "v1",
+          "name": "Domaine des Tilleuls",
+          "role": "Lieu",
+          "status": "confirmé",
+          "cost": 6800,
+          "from": "14:00",
+          "until": "01:00",
+          "critical": true
+        },
+        {
+          "id": "v2",
+          "name": "Atelier des saisons",
+          "role": "Traiteur",
+          "status": "option",
+          "cost": 9200,
+          "from": "17:30",
+          "until": "23:30",
+          "critical": true
+        },
+        {
+          "id": "v3",
+          "name": "Studio Lina",
+          "role": "Photo",
+          "status": "confirmé",
+          "cost": 2400,
+          "from": "15:00",
+          "until": "23:00",
+          "critical": false
+        },
+        {
+          "id": "v4",
+          "name": "À choisir",
+          "role": "Fleurs",
+          "status": "manquant",
+          "cost": 1800,
+          "from": "10:00",
+          "until": "15:00",
+          "critical": false
+        },
+        {
+          "id": "v5",
+          "name": "Orchestre léger",
+          "role": "Musique",
+          "status": "confirmé",
+          "cost": 1350,
+          "from": "19:00",
+          "until": "00:30",
+          "critical": false
+        }
+      ],
+      "contracts": [
+        {
+          "id": "c1",
+          "vendorId": "v1",
+          "title": "Location du domaine",
+          "status": "signé",
+          "amount": 6800,
+          "note": "Jauge 140. Repli intérieur inclus dans la visite, pas encore annexé."
+        },
+        {
+          "id": "c2",
+          "vendorId": "v2",
+          "title": "Traiteur",
+          "status": "envoyé",
+          "amount": 4600,
+          "note": "Acompte seulement. Le menu n’est pas figé."
+        },
+        {
+          "id": "c3",
+          "vendorId": "v3",
+          "title": "Reportage photo",
+          "status": "signé",
+          "amount": 1200,
+          "note": "Solde le jour J. Aucun envoi automatique."
+        }
+      ],
+      "logistics": [
+        {
+          "id": "l1",
+          "title": "Navette gare → domaine",
+          "status": "à confirmer",
+          "note": "Deux rotations envisagées, pas encore chiffrées.",
+          "domain": "logistique"
+        },
+        {
+          "id": "l2",
+          "title": "Hébergements proches",
+          "status": "liste",
+          "note": "8 chambres retenues à titre indicatif, sans réservation groupée.",
+          "domain": "logistique"
+        }
+      ],
+      "music": [
+        {
+          "id": "m1",
+          "title": "Entrée cérémonie",
+          "status": "piste choisie",
+          "note": "Morceau instrumental, 2 minutes.",
+          "domain": "musique"
+        },
+        {
+          "id": "m2",
+          "title": "Dîner",
+          "status": "à valider",
+          "note": "Volume bas jusqu’au dessert.",
+          "domain": "musique"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg1",
+          "title": "Faire-part",
+          "status": "brouillon",
+          "note": "Noms, date, lieu, une phrase. RSVP à la main.",
+          "domain": "messages"
+        },
+        {
+          "id": "msg2",
+          "title": "Infos pratiques J-7",
+          "status": "non écrit",
+          "note": "Horaires, plan B, accessibilité.",
+          "domain": "messages"
+        }
+      ],
+      "souvenirs": [
+        {
+          "id": "s1",
+          "title": "Livre d’or",
+          "status": "prévu",
+          "note": "Une table, un stylo, pas de borne.",
+          "domain": "souvenirs"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "b1",
+          "time": "15:00",
+          "title": "Accueil des témoins",
+          "track": "logistique",
+          "owner": "Témoins"
+        },
+        {
+          "id": "b2",
+          "time": "15:40",
+          "title": "Arrivée des invités",
+          "track": "logistique",
+          "owner": "Lieu"
+        },
+        {
+          "id": "b3",
+          "time": "16:00",
+          "title": "Cérémonie au jardin",
+          "track": "ceremonie",
+          "owner": "Camille & Gabriel"
+        },
+        {
+          "id": "b4",
+          "time": "16:40",
+          "title": "Photos de groupe",
+          "track": "prestataires",
+          "owner": "Studio Lina"
+        },
+        {
+          "id": "b5",
+          "time": "17:10",
+          "title": "Cocktail",
+          "track": "prestataires",
+          "owner": "Traiteur"
+        },
+        {
+          "id": "b6",
+          "time": "19:30",
+          "title": "Dîner",
+          "track": "prestataires",
+          "owner": "Traiteur"
+        },
+        {
+          "id": "b7",
+          "time": "22:00",
+          "title": "Ouverture du bal",
+          "track": "ceremonie",
+          "owner": "Musique"
+        },
+        {
+          "id": "b8",
+          "time": "23:40",
+          "title": "Dessert de nuit",
+          "track": "logistique",
+          "owner": "Traiteur"
+        }
+      ],
+      "creations": [],
+      "journal": [],
+      "calcLog": [],
+      "lastEffect": null
+    }
+  ]
+}

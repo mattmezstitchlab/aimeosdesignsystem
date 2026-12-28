@@ -1,0 +1,242 @@
+AIME® — Mode d’emploi actif · résultats locaux
+Compilation et lint réussis. npm test : 111 réussis, 0 échec, 0 ignoré. Audit statique : 94 fichiers. Parcours Chromium du site autonome : usage, parcours, finalisation, fusion, point_zero, vivant, systeme, dossier, pas_a_pas et intention.
+Rejouer depuis les sources : npm run build puis python3 -B tests/usage.py dist. À 375 × 812 et 1 440 × 900, les contrôles comparent les fiches affichées aux enregistrements du navigateur dans des profils de test isolés.
+• Mon parcours : navigation par étapes dans Nouvelle intention, Mariage guidé et Tableau de bord, avec tiroir sur mobile. Reprise d’une association et d’un mariage créés dans la livraison précédente, données et révisions identiques après navigation et rechargement.
+• Nouvelle intention, Mariage guidé et tableau de bord : fonds blancs, textes et pictogrammes noirs contrôlés par tests/intention.py. Le MP4 local a été lu en entier dans Chromium (20,9 s), avec retour automatique au début, pause et reprise. Le mode mouvement réduit suspend la lecture automatique.
+• Accueil : trois faces, tissage de 40 cercles, 16 couches, aucun canevas 3D. Passer la première étape et essayer une simulation laisse le stockage des projets vide et le compteur à zéro.
+• Orientation : les sept raccourcis, la recherche, le retour au clavier, le choix du type de projet et les liens du mode d’emploi sont contrôlés par tests/usage.py et tests/intention.py. Les comparaisons de l’accueil à huit largeurs entre 320 et 1 440 px ne montrent de différence qu’à l’emplacement du bouton d’orientation.
+• Création par le champ ou un cercle. Nom, expérience, compétence privée puis proposée dans AI, retrait, rechargement, projet, rendez-vous, téléchargement et vérification de la copie JSON. Les préférences de ME restent séparées du projet sélectionné.
+• Contrôle complémentaire : huit repères enregistrés → 100 % après rechargement. Suppression du seul document → 7/8. La correction du déplacement au survol du bouton Calendrier a été vérifiée à 1 440 px après un échec à la limite du bouton.
+• Reprise : création d’une identité et d’un mariage dans la livraison précédente, puis ouverture de cette édition sur la même origine. Les deux fiches et leurs révisions sont restées identiques après consultation et changement d’espace à 375 et 1 440 px.
+Limites : Chromium avec tailles mobiles émulées, pas de vérification sur appareils physiques. Le travail reste local au profil du navigateur. Aucune synchronisation entre appareils. Les fiches de démonstration et simulations ne sont pas comptabilisées.
+
+---------------------------------------------------------------------
+AIME® — Mariage guidé · résultats locaux
+Compilation TypeScript/Vite et lint réussis. npm test : 111 réussis, 0 échec, 0 ignoré. Audit des 88 fichiers du build autonome réussi. Neuf suites Chromium sur ce build : parcours, finalisation, fusion, point_zero, vivant, systeme, dossier, pas_a_pas et intention. Pour rejouer le mariage seul depuis les sources : python3 -B tests/intention.py dist.
+
+À 375 × 812 et 1 440 × 900, dans des profils Chromium vierges, tests/intention.py utilise les commandes de l’interface puis compare l’écran et le projet relu dans IndexedDB :
+1. Accueil → Essayer le mariage guidé → Camille & Gabriel. La fiche des mariés s’ouvre directement ; passer aux invités sans modifier la fiche ne change pas la révision.
+2. Réponse de Tiphaine Aubert : en attente → confirmée. Présences : 72 → 73. À 145 € par convive, repas : 10 440 → 10 585 €. La réponse est retrouvée dans la liste complète et le montant dans Budget.
+3. Herbier Sauvage : en attente → confirmé. Prestataires confirmés : 4 → 5 sur 6. Les lignes budgétaires restent identiques : une disponibilité n’est pas un engagement.
+4. Bilan : 73 présents sur 80, une personne à placer. Aller-retour Budget et Jour J (144 graduations). Projet identique après rechargement.
+5. Autre mariage via Choisir un espace : 12 000 € de budget et listes vides. 31/02/2027 refusé sans écriture, 03/07/2027 et lieu enregistrés. Ajout d’un invité, confirmation, absence, nouvelle confirmation et placement. Ajout d’une photographe avec devis de 1 250 €. Verrou des invités, déverrouillage, rechargement et retour à la démo sans mélange des deux projets.
+
+Contrôles complémentaires : à 375 et 1 440 px, création d’un mariage dans la version précédente, avec un invité et un prestataire. Chargement du nouveau build sur la même origine et le même profil, lecture des quatre étapes, passage à la démo et retour : projet intégral identique, y compris l’identifiant et la révision. À 375 et 1 366 px, devis non renseigné distingué de zéro, indisponibilité signalée au bilan. Les réponses GET des catalogues intentions et dossier concordent avec les fichiers locaux ; repli local du parcours essayé avec une erreur 503 provoquée.
+Recette : mise à jour du libellé attendu pour le choix d’espace et attente de la vue Associations avant la touche Fin du Prisme après deux échecs de parcours. Nouvelle exécution complète réussie.
+Limites : mobile émulé, pas d’essai sur appareil physique ni dans d’autres navigateurs. La démo utilise des personnes fictives. Les calculs et l’enregistrement local sont effectifs ; les réponses sont saisies manuellement, sans communication avec les invités ou les prestataires, réservation, signature ni paiement. Aucun essai de service externe réel.
+
+---------------------------------------------------------------------
+AIME® — Accueil · de l’intention aux étapes du tableau de bord
+Compilation, lint, 111 tests et audit statique réussis. Neuf suites sur release sous Chromium : parcours, finalisation, fusion, point_zero, vivant, systeme, dossier, pas_a_pas et intention. Une première exécution du parcours des couches avait échoué sur l’apparition du Prisme ; reprise ciblée puis exécution complète réussies.
+À 375 et 1 440 px : champ vide, exemples modifiables, création d’un mariage, décompte des repères, retour depuis les instruments et la mémoire, reprise avec simulation sans modification, création graphique, date impossible écartée, saisie d’un événement et d’une entreprise, persistance et blocages explicites. Aucun texte de la demande de dossier dans le stockage testé ni dans l’adresse. 19 destinations du menu et deux renvois vérifiés depuis le guide. Les 25 planches et les six pages du manuel ont été contrôlées séparément.
+Adaptateur des amorces, avec la clé publique pour la lecture de contrôle : GET 200, huit entrées identiques à la copie locale ; OPTIONS 204 ; POST, PUT et DELETE 405. Build de vitrine essayé localement avec cette réponse et avec un échec 503 provoqué. La consultation de la préparation n’a créé aucun projet avant confirmation. Aucun texte saisi dans les requêtes observées.
+Limites : les intentions sont interprétées par des règles locales, sans compréhension générale garantie. Le compteur de capsule ne prouve ni une exécution ni un accord. Aucune réservation, fabrication, signature ou transaction externe. Appareils physiques, autres navigateurs, lecteurs d’écran, voix, impression sur papier et services externes non vérifiés.
+
+---------------------------------------------------------------------
+AIME® — Mode d’emploi · Pas à pas du site
+Source : les quatre étapes du guide et les scènes de Découvrir. Comparaison des deux sommaires et allers-retours vers les 20 exemples dans leurs 8 groupes. La référence IA indique l’origine « Site AIME® · Découvrir » et les liens des 14 chapitres et 20 exemples. Les 106 fichiers contrôlés dans les références, moteurs, capsules, mariage, monde et Design System sont identiques à ceux de l’archive de départ.
+Compilation, lint et 111 tests réussis. Audit des 81 fichiers statiques de release réussi. Huit suites Chromium sur release : parcours, finalisation, fusion, point_zero, vivant, systeme, dossier et pas_a_pas. Sur 375 et 1 440 px : prise en main, recherche, sélecteurs, 14 chapitres, 20 exemples, passage du faire-part au mini-site, retrait de l’accord et remise à zéro. Le changement de lieu reste exclu de l’aperçu jusqu’au nouvel accord. Vérification complémentaire sur une entreprise d’essai : ni son nom ni la saisie de l’exercice dans la référence publique, projet inchangé.
+Navigation : 18 destinations du menu, deux renvois et accès directs aux 25 planches du dossier. Correction d’une fermeture du menu au clavier juste après le changement d’onglet du guide. Impression Chromium : six pages A4 pour le manuel et 25 pour le dossier. Le PDF d’exemple est produit sans projet enregistré.
+Lecture anonyme de l’adaptateur des exercices : GET 200, 25 consignes identiques à la copie locale ; OPTIONS 204 ; POST, PUT, DELETE 405. Build de vitrine essayé localement avec cette réponse et avec une erreur 503 provoquée pour vérifier le repli. Aucun contenu saisi envoyé par les exercices.
+Limites : tailles mobiles émulées, pas de contrôle sur appareils physiques, autres navigateurs, lecteur d’écran, synthèse vocale ou imprimante. Les exercices ne publient pas de mini-site, n’envoient aucun message et ne réservent rien. Aucun contrôle de service réel de publication ou d’envoi.
+
+---------------------------------------------------------------------
+AIME® — Agentic Design System · revue indépendante
+Compilation TypeScript/Vite et lint réussis. Dernière exécution de npm test : 111 tests réussis, 0 ignoré, 0 échec. Les 11 anciens fichiers de tests, les moteurs, les références géométriques et les contenus précédents ont été comparés à l’archive de départ (96 fichiers inchangés dans les périmètres contrôlés).
+Incident de recette : une passe antérieure a échoué sur la recherche de « 650 » dans la vue du participant. Un UUID de test contenant ces chiffres déclenche la même assertion sans tarif transmis. Le test isolé puis les suites complètes ont réussi sans modifier le test ni le moteur. Instabilité possible de cette assertion sur les UUID aléatoires.
+Six suites Chromium réussies sur release : parcours, finalisation, fusion, point_zero, vivant, systeme. Les entrées Découvrir et Ma capsule, la démo, l’Atelier, la fiche, le choix d’un autre musicien, la mémoire et les blocages du Point zéro restent couverts. Aucune activation supplémentaire de compte, d’IA ou de remise réelle.
+Planche à 1 440 et 375 px : menu, clavier et retour, 12 instruments à 30°, 144 graduations, 40 cercles, zoom, monochrome, 5 projections du cœur et 16 couches, distribution, fiches et filtres, contrôle des formules, audit JSON et absence d’ouverture de la base privée. Contrôles complémentaires : 14 largeurs de 320 à 1 920 px sans débordement horizontal observé, pointage de la couronne, lecture/pause, retrait des champs, neuf simulations sur copies et quatre tailles SVG. Les exports CSS reproduisent les six épaisseurs nominales et les quatre couleurs. Les canaux du SVG de flux monochrome sont neutres.
+Adaptateur public testé avec la clé anonyme, sans compte privilégié : GET 200, 12 notices identiques au fichier local, OPTIONS 204, POST, PUT et DELETE 405. Build de vitrine essayé dans Chromium avec cette réponse puis un HTTP 503 provoqué : repli sur les 12 notices locales. Pas de test d’écriture distante : la route est en lecture seule.
+Livraison autonome : audit statique réussi, 75 fichiers, 5 510 117 octets avant compression. L’analyse a notamment détecté puis permis de retirer une branche API inactive du code compilé. Les navigateurs mobiles sont émulés ; validation humaine sur appareils physiques et décision graphique restent à faire. Avertissements Rollup non bloquants : annotations Zod, imports statiques et dynamiques, deux gros modules.
+
+---------------------------------------------------------------------
+AIME® — ASTRA · Mémoire vivante et parcours du fondateur
+Comparaison des pièces, sans exécution : 1 793 octets initiaux communs. Réextraction identique des deux portraits et du catalogue. 14 chapitres visibles, 1 ébauche privée hors livraison, 11 citations de chronologie, 8 synthèses d’avis, 17 URL distinctes au total. Aucun contrôle indépendant des liens lors de la comparaison. Voir MEMOIRE.md.
+Node 24.19.0, npm 11.17.0, Python 3.12.3, Playwright 1.62.0, Chromium 151.0.7922.34. npm run lint : OK. npm test : 111 réussis, dont les 101 antérieurs ; aucun échec ni test ignoré. Compilation, release et audit statique réussis. Avertissements Rollup : commentaires de Zod, imports mixtes et deux modules de plus de 500 kB.
+Cinq suites Chromium sur fichiers statiques : parcours, finalisation, fusion, point_zero et vivant. Lecture du fondateur sur 1 440 et 375 px, clavier, curseur, Prisme, aller-retour vers la fiche, brouillons, réorganisation, masquage, archivage, suppression, export et restauration. Sur 375 px : photo PNG, lecture WebM, PDF privé, reprise sans duplication, copie sélective, recherche et couches. Le contrôle supplémentaire du brouillon HTML exige la pièce d’origine hors ZIP.
+Contrôle complémentaire 1 440 et 375 px : retour du parcours au même mariage, au même brouillon et à la même comparaison 80 → 100 invités, sans écriture. Un déplacement après rechargement perdait le chapitre sélectionné : corrigé et couvert. Un premier passage du curseur du Prisme avait échoué ; le parcours complet est repassé. Corrections du lint et de la reconnaissance WebM vérifiées.
+Contrôle des adaptateurs en lecture avec accès anonyme : les trois publications concordent avec les fichiers locaux ; commandes privées sans identité refusées. Pas de test de synchronisation avec un compte vérifié, d’écriture de copie distante, de remise réelle ou de modèle externe. Les deux derniers restent désactivés. Les vues mobiles sont émulées, pas testées sur un appareil physique.
+
+---------------------------------------------------------------------
+AIME® — ASTRA · Fiche Matt Mez Sax, LE MONDE AIME et Point zéro
+npm run lint : OK. npm test : 101 tests passés, 0 échec, 0 ignoré, y compris les 88 antérieurs.
+npm run build et npm run release : OK. Avertissement de taille de deux modules > 500 kB.
+npm run audit:statique : 59 fichiers, 5 152 159 octets dans la livraison autonome contrôlée.
+npm run test:navigateur : quatre suites Chromium réussies sur fichiers locaux ; les 24 passages antérieurs et les deux passages Point zéro en 1 366 et 375 px. Accès prestataires et recherche, clavier, huit notes, preuves, autre saxophoniste sans devis ni engagement, fonctions et missions, entrée depuis fiche/menu/tableau/+/Atelier, correction, consentement refusé, effacement, conservation de la simulation. Aucune requête externe ni erreur de page relevée pendant ces parcours statiques. Les liens de tiers n'y sont pas ouverts.
+Serveur sur doubles en mémoire uniquement : refus anonyme, non-président, couple tiers, données excessives, consentement manquant, révision ou contenu modifié, absence du président, complément et refus, doublons, retrait et expiration, panne de persistance et panne IA, cycle jusqu’à remise après deux validations humaines fictives. Pas de transmission, de compte président ni de validation réelle de la sécurité du service. Tests et limites : docs/BILAN.md.
+Incidents intermédiaires : corrections de typage, lint et ciblage du bouton Musique ; suites repassées. La configuration inactive accessible en lecture anonyme a été retirée, le service privé demeure bloqué. Pas de test concluant d’une réception réelle ou du service en ligne.
+
+---------------------------------------------------------------------
+AIME® — ASTRA · Recette de fusion du mariage
+Environnement : Node 24.19.0, npm 11.17.0, Python 3.12.3, Playwright Python 1.62.0, Chromium 151.0.7922.34 (Linux).
+Sources : 28 fichiers épinglés contrôlés ; 10 tests du moteur de référence passés séparément.
+npm run lint : OK dans le périmètre configuré. npm test : 88 passés, 0 échec, 0 ignoré.
+70 contrôles du maître et 18 nouveaux dont 10 adaptés du dépôt mariage.
+npm run build, npm run release et npm run audit:statique : OK. 53 fichiers autonomes, 4 910 640 octets.
+Avertissements : ESLint verrouillé déprécié, commentaires de Zod écartés par Rollup, imports mixtes et deux modules de plus de 500 kB.
+Incident corrigé : contrôle v2 09 initialement en échec sur la présence de forecastUnit: undefined après sérialisation JSON. Les lignes fixes omettent désormais la propriété optionnelle. Les erreurs intermédiaires de typage et de lint ont été levées.
+
+Chromium : 13 parcours de parcours.py, 5 de finalisation.py et 6 passages de fusion.py (flow deux fois, incidents, work, archives, stale).
+Pas d’erreur de page ni de demande hors ressources statiques constatée sur ces passages finaux. Les requêtes sont interceptées par le pilote, pas de validation d’un hébergeur réel.
+flow 1 366 et 375 px : galerie clavier, comparaison, 7 outils concernés, Prisme, Jour J, 4 retours Traiteur, saisie conservée, abandon, double validation, relecture et tarif.
+incidents : 25 000 → 22 000 sans économie, prestataire à choisir, repli, retard 30 → 35 min et demande de décision sans déplacer l’horaire fixe.
+work : tâche dépendante, responsable, échéance, décision, proposition locale, Atelier, document, projection sans texte privé témoin et mariage indépendant.
+archives : Mont Noir et Provence, JSON v2 mixte, doublons, restauration v3, photo locale. stale : conflit entre deux onglets refusé.
+Mesures de finalisation.py sur ce passage : découverte 12 gestes / 0 ressaisie / 0 blocage, 0,65 s ; Prisme repas 4 / 0 / 0, 0,52 s ; artisan 17 / 1 / 1 attendu, 1,23 s. Ce sont des durées automatisées, pas une mesure de l’effort humain.
+Limites, résultats et fonctions non connectées : BILAN.md et FUSION.md. Les résultats ci-dessous sont historiques et ne se cumulent pas avec ceux de cette édition.
+
+---------------------------------------------------------------------
+AIME® — ASTRA · Recette locale de la référence antérieure · Accueil et Jour J
+Architecture Intelligente de la Mémoire Ensemble
+
+Environnement : Node 24.19.0, npm 11.17.0, Python 3.12.3, Playwright Python 1.62.0, Chromium 151.0.7922.34 (Linux).
+Référence : npm run build et npm run release OK ; npm run lint OK dans le périmètre configuré.
+Audit : 38 fichiers statiques contrôlés, aucun marqueur interdit détecté par tools/audit.py.
+Extraction propre, installation depuis le verrou npm sans .env, build, audit, lint et 70 tests OK ; dist identique à release (comparaison binaire récursive).
+Avertissements non bloquants : imports statiques et dynamiques des mêmes modules, gros bundles ; avertissement npm sur la branche ESLint verrouillée.
+Aucune publication GitHub ou Cloudflare pendant la recette. Les contrôles et leur périmètre sont explicités dans docs/BILAN.md.
+
+Nouvelle exécution sur les sources retouchées
+-------------------------------------------
+Node : 70 réussis, 0 échoué, 0 ignoré (3 375,91 ms). Les 70 intitulés sont identiques à la liste conservée ci-dessous.
+Chromium : 13 parcours de tests/parcours.py + 5 de tests/finalisation.py sur release/, en profils éphémères.
+Les boutons circulaires sont vérifiés dans le récit, la vue de travail et la projection : 12 pictos avec disque, face et libellé, 144 graduations.
+Vérifications complémentaires hors pilote permanent :
+  - 375 × 812, 2D, mouvement réduit : molette du recto jusqu’au chapitre 14 puis retour, aucun chapitre sauté.
+  - Même dimension avec mouvement : six balayages émulés, recto → 1 → 2 → 3 → 2 → 1 → recto. Centre horizontal à 187–188 px, projet inchangé.
+  - 1 366 × 768, 2D, mouvement réduit : centre horizontal à 683 px, aucune animation détectée sur les quatre étapes d’ouverture.
+  - Cadrage du recto de 320 × 568 à 1 920 × 1 080 sur dix tailles, sans débordement horizontal du document. Les chapitres suivants peuvent défiler verticalement, notamment en paysage.
+  - Somme des tailles sur disque, fichiers distincts observés sur le recto : 2D 320 × 568, 8 fichiers / 1 053 141 octets ; 3D 1 440 × 900, 11 fichiers / 1 563 603 octets. Pas de mesure de débit, de fréquence d’images ou de latence humaine.
+  - Premier essai du scénario accueil : délai dépassé après Page suivante. Attente du rendu de la planche AI ajoutée au test, puis passage complet réussi.
+  - ZIP de remise : la requête interceptée rendait le fichier mais le pilote n’a pas reçu d’événement de téléchargement. Sur une origine HTTP locale, le clic Réglages → Projet complet · ZIP a bien téléchargé l’archive à 375 et 1 440 px. Contrôle du nom, comparaison binaire et présence de l’audit. Ce lien de remise n’est pas inclus dans le site autonome du ZIP.
+
+Tests métier, imports et protections — mêmes cas rejoués ; durées détaillées de la recette précédente
+----------------------------------------------------------------------------------------------------
+
+> vite-react-ts-fullstack@0.0.0 test
+> node --test scripts/run-fusion-tests.mjs tests/core.mjs src/lib/wedding/*.test.ts
+
+✔ mariage vierge: aucune donnée fictive, champs manquants signalés (73.497782ms)
+✔ Genesis produit trois scénarios sans appel distant (17.116827ms)
+✔ ajout puis annulation d’un invité, budget et placement recalculés (6.010788ms)
+✔ retard de cérémonie et indisponibilité prestataire restent des calculs locaux (59.286752ms)
+✔ autopilot ignore un second passage de la même clé (3.73035ms)
+✔ mémoire collective: une hypothèse distante ne remplace pas un fait validé (2.835435ms)
+✔ sans clé API le plan est déterministe et l’archive .aime se rouvre (235.561316ms)
+✔ each confirmed person has one seat and capacity holds (1.711463ms)
+✔ a date change does not move tasks (36.887588ms)
+✔ public programme hides backstage and escapes names (4.48964ms)
+✔ guest projection has no budget (0.661796ms)
+✔ import rejects a broken date (1.155587ms)
+✔ the frozen registry holds 1 024 unique colours (24.509458ms)
+✔ sixteen grid families draw (3.235294ms)
+✔ twenty-four official radials render (6.145631ms)
+✔ local vault is not an encrypted export (1183.147612ms)
+✔ jour j keeps 144 graduations (13.740695ms)
+✔ visible names stay human (0.904838ms)
+✔ CIRCLE + · deux axes sur un registre, sans création d’outils par combinaison (74.419821ms)
+✔ Intention · formats, quantités et objectifs, sans interpréter un titre comme une consigne (3.100517ms)
+✔ Composition · producteurs communs, dépendances, ordre, validation et contrats de sortie (5.730797ms)
+✔ Production · chiffrage, fournitures, délai et contrôle humain dans chaque type d’espace (29.215128ms)
+✔ Préparation · entrées incomplètes, plafonds, délais et verrous bloquent la livraison (8.191058ms)
+✔ ADN · style par espace, sécurité des textes SVG et CSV, réédition et refus des gabarits invalides (5.122031ms)
+✔ Registre · aucune exécution de fabrication, publication, réservation, signature ou paiement (5.254432ms)
+✔ Mémoire · recherche et édition d’une formule, séparation des automatismes, sauvegarde et restauration (10.687354ms)
+✔ CIRCLE + · modèle partagé sur consentement, retrait, nouvel accord, restauration sans droits (6.62819ms)
+✔ Écosystème mariage · simulateur de réception, jour J, budget et annuaire projeté sans mutation (9.643233ms)
+✔ Prisme · chaque résultat remonte au registre ; aucun essai ne modifie le projet (47.086999ms)
+✔ Prisme · accord documentaire, retrait et confidentialité des modèles (3.556928ms)
+✔ Prisme · budget verrouillé, créneau en conflit et absence de disponibilité déclarée (7.051534ms)
+✔ Plein écran · relecture limitée aux cibles attestées ; pas de clé, titre, texte ou ordre ajouté (0.545343ms)
+✔ Plein écran · 80 à 100 invités : même calcul que la réception ; distribution photographe attestée (23.60492ms)
+✔ Projection d’une formule · sélection, simulation, validation et exécution sont distinctes et sans saisies (3.086771ms)
+✔ Jour J collectif · liste positive, autorisation spécifique du réel, dépendances fermées et verrou (1.617311ms)
+✔ Jour J · un retard laisse un créneau indépendant intact (0.933752ms)
+✔ ME · le visuel reste privé par défaut, la visibilité se révoque sans copie dans l’accord (40.218875ms)
+✔ ME conserve une fois le savoir-faire, y compris après migration, sauvegarde et retrait d’AI (3.281036ms)
+✔ ME · les trois visuels de démonstration sont des fichiers WebP locaux (1.782129ms)
+✔ six fiches de démonstration, une capsule personnelle et cinq contextes collectifs, sans dotation fictive hors mariage (4.659744ms)
+✔ saxophone : deux créneaux sur copie, chevauchement DJ, effets et validation explicite (6.416228ms)
+✔ pas de doublon sur les cinq forfaits du pilote, repas sur réponses confirmées (5.410765ms)
+✔ mémoires distinctes, double autorisation et lecture des seules références choisies (4.618781ms)
+✔ accords locaux : verrou, séparation des exemples et conflit entre deux projets (9.611331ms)
+✔ le cadran du participant relit ses seuls créneaux par date sans copier les projets (5.691413ms)
+✔ CIRCLE + : les trois convergences distribuent uniquement les données utiles, sur copie (53.776771ms)
+✔ point zéro commun aux quatre types : ni partage implicite ni distribution en double (40.785412ms)
+✔ retour sélectif vers le traiteur et les intervenants, sans propagation des essais (26.717598ms)
+✔ horaire révisé : le retour vers la capsule concernée exige un nouvel accord (11.417796ms)
+✔ quatre capsules autonomes : identités stables, déclarations et mémoires séparées (4.339394ms)
+✔ trois collaborations et leur revalidation : une ligne par intervention, aucun doublon, retrait réversible (25.373046ms)
+✔ changement de tarif du traiteur : 72 repas, aucune double dépense, prix validé protégé (13.819985ms)
+✔ identité du prestataire : un homonyme ne remplace ni les coordonnées ni les conditions d’un autre (5.681956ms)
+✔ décaler le bal prépare deux ajustements ciblés, sans déplacer le dîner ni les créneaux validés (45.80067ms)
+✔ heure manquante, doublon de sélection, chevauchement et limite du lieu bloquent l’accord (3.719929ms)
+✔ quatorze chapitres, sept familles et dix-huit exemples distincts en plus de la réception et de l’imprévu (5.55278ms)
+✔ Jour J · la rencontre passe au vrai cadran sans copier les données ni écrire un accord (25.173606ms)
+✔ Jour J · les débuts constatés, les retards simulés et les rendez-vous convenus restent séparés (13.157043ms)
+✔ Jour J · passage de minuit, une intervention par formule et révocation des horaires (3.475712ms)
+✔ une identité, deux rôles, accords indépendants sans copie de la mémoire privée (8.445532ms)
+✔ Jour J · distinguer simultanéité, lien à un moment et dépendance du programme (4.145972ms)
+✔ invitations et tables · une réponse, un seul repas et son incidence sur les places et le budget (2.251672ms)
+✔ cagnotte et discours · calcul borné, décalage du bal, ni facture ni modification du programme (2.151112ms)
+✔ mini-site · seulement les titres et heures des moments validés, sur autorisation (0.965783ms)
+✔ réception : chaque repas, les tables et la marge sont calculés sur copie (6.621025ms)
+✔ le nom des outils conserve les identifiants et les liens des règles Wedding (0.954576ms)
+✔ registre et dépendance · désactivation sans mutation de la source (0.389734ms)
+✔ hypothèse du PDF via le moteur de calcul (0.734079ms)
+✔ le jumeau et Synapse ne changent pas les données réelles (68.993786ms)
+✔ sauvegarde et restauration isolées, contrôles de structure (1.794513ms)
+ℹ tests 70
+ℹ suites 0
+ℹ pass 70
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6850.238159
+
+Parcours Chromium · build autonome release, fenêtres desktop et mobile, profils temporaires
+-------------------------------------------------------------------------------------------
+chapitre-3 [1366, 1366, 768, 'Les bons outils, au bon moment.', 1]
+chapitre-4 [1366, 1366, 768, 'Tout est lié.', 0]
+chapitre-6 [1366, 1366, 768, 'Le jour J, profitez.', 0]
+chapitre-7 [1366, 1366, 768, 'La rencontre', 0]
+14 chapitres, animations, touches, défilement, plein écran, cadran 3D et calculs de 80 à 100 invités OK
+ingenierie [1440, 1440, 900, 'Modèle 3D', 1]
+Finitions, composition, états du dessin et du cœur, 5 caméras, cotes, GLB/STL/JSON OK
+manuel [1440, 1440, 900, 'Mode d’emploi', 0]
+mobile-2d [375, 375, 812, 'Une seule capsule.', 0]
+mobile-jour-j [375, 375, 812, 'Jour J', 0]
+4 étapes du guide, 5 niveaux, impression, focus et mobile 375px OK
+Erreurs de la page : []
+placement [1400, 1400, 900, 'Tables', 0]
+Douze outils accessibles au clavier, 36 onglets, compteurs non nuls et Jour J 144 OK
+Modifications, calculs, contrat signé, décisions, blocage croisé, notes, AI et journal OK
+Sauvegarde chiffrée, restauration, isolation, retrait et réactivation, 2D/3D et rechargement OK
+Genesis, jumeau (10), Convergence (3), Synapse, Autopilot et formule locale OK
+Réception, horaires, préférences, validation, retour aux valeurs du projet et données partagées avec Studio OK
+Erreurs de la page : []
+Six prestataires, talents, calculs saxophone, DJ, conflit, consentement, six sources, traiteur et déconnexion OK
+Identité unique, photo privée, deux espaces et rôles, tarifs, créneau et retrait des coordonnées entre onglets du même profil OK
+Ma capsule : ME seul, déploiement, repli, 16 couches indépendantes, Prisme, liaison privée, retrait et retour à la capsule officielle OK
+Portrait, couple et logo sur mobile, persistance, autorisation et retrait, annuaire interactif et convergence par + sans écriture OK
+Erreurs de la page : []
+Vingt exemples accessibles, douze simulations interactives, consentement, incidence chiffrée, aucune écriture, passage au Jour J et à Et si… OK
+Jour J commun : 24 h, 144 graduations, lecture, zoom, couronnes, prévu/simulé/réel, persistance et dépendance personnalisée OK
+Erreurs de la page : []
+WebGL désactivé dans Chromium : repli 2D, +, calendrier et données intactes OK
+Erreurs sans WebGL : []
+
+Compléments et mesures du pilote de test (pas des temps humains)
+-------------------------------------------------------------------
+Accueil · cadrage, geste tactile émulé, clavier, mouvement réduit, photo d’exemple et trois accès sans compte ; blocage IndexedDB signalé OK
+Découvrir / de 80 à 100 / lecture des effets : 12 actions ; 0 ressaisie(s) ; 0 blocage(s) attendu(s) ; 0.85 s automatisées.
+Découvrir · reprise, clavier, réglages, ordre du flux, clic sur un lien et 4 origines vers le + sur 375 px OK
+Camille & Gabriel / Prisme / repas : 4 actions ; 0 ressaisie(s) ; 0 blocage(s) attendu(s) ; 0.60 s automatisées.
+Camille & Gabriel · consentement, horaires anonymisés, relecture, plein écran persistant et conservation du modèle seul OK
+Entreprise / commande de 20 bougies / correction du délai / fiche : 17 actions ; 1 ressaisie(s) ; 1 blocage(s) attendu(s) ; 1.29 s automatisées.
+Entreprise · mobile, blocages, méthode privée, atelier, calculs, présentation, CSV, fiche et partage du modèle seul OK
+Graphisme · deux axes, intention, SVG local modifiable, contrôle de révision entre deux onglets OK
+Aucune requête hors des fichiers locaux ni erreur de page détectée.
+
+Aucune conclusion de conformité ou de réduction de charge cognitive. Voir BILAN.md pour les limites et les échecs intermédiaires.

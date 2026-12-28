@@ -1,0 +1,36 @@
+{
+  "name": "LE MONDE AIME",
+  "founder": "Matthieu Laurent Lecointre",
+  "roles": [
+    {"id":"ag","title":"Assemblée générale et membres","group":"Instances","work":"Orientations, votes, approbations et historique des délibérations selon les statuts."},
+    {"id":"ca","title":"Conseil d’administration","group":"Instances","optional":true,"work":"Suivi des décisions et registre des délégations, dans les limites statutaires."},
+    {"id":"bureau","title":"Bureau","group":"Instances","work":"Préparation des réunions et coordination des activités. Aucune autorisation de dossier par défaut."},
+    {"id":"president","title":"Présidence","group":"Coordination","work":"Coordination, représentation et validation personnelle des dossiers mariage : autoriser la préparation puis valider la remise après relecture."},
+    {"id":"vice","title":"Vice-présidence","group":"Coordination","optional":true,"work":"Uniquement les projets expressément délégués. Aucun pouvoir de génération ou de remise de dossier."},
+    {"id":"secretariat","title":"Secrétariat","group":"Coordination","work":"Convocations, adhésions, comptes rendus et archivage des décisions."},
+    {"id":"adjoint-s","title":"Secrétariat adjoint","group":"Coordination","optional":true,"work":"Appui aux convocations et aux archives, uniquement sur les tâches confiées."},
+    {"id":"tresorerie","title":"Trésorerie","group":"Coordination","work":"Budgets associatifs, justificatifs, rapprochements et comptes de l’association. Aucun devis professionnel dans ces comptes."},
+    {"id":"adjoint-t","title":"Trésorerie adjointe","group":"Coordination","optional":true,"work":"Appui aux justificatifs et aux rapprochements attribués, sans procuration implicite."},
+    {"id":"actifs","title":"Membres actifs","group":"Participation","work":"Uniquement les activités et missions qui leur sont affectées."},
+    {"id":"benevoles","title":"Bénévoles","group":"Participation","work":"Missions affectées uniquement, avec les seules consignes nécessaires."},
+    {"id":"commissions","title":"Responsables de commissions","group":"Participation","work":"Organisation et suivi des seules missions confiées à leur commission."},
+    {"id":"honneur","title":"Membres d’honneur et bienfaiteurs","group":"Soutiens","work":"Soutien et contributions. Représentation selon mandat, aucun accès automatique aux dossiers."},
+    {"id":"parrainage","title":"Parrains et marraines","group":"Soutiens","work":"Accompagnement et représentation uniquement selon mandat, sans droit sur les dossiers."},
+    {"id":"partenaires","title":"Partenaires","group":"Soutiens","work":"Contributions selon convention. Ni accès automatique aux dossiers, ni réservation ou paiement lié."}
+  ],
+  "missions": [
+    {"id":"budget","name":"Budget","owner":"Trésorerie","source":"Budget et justificatifs associatifs autorisés","result":"Repérer les écarts de rapprochement","doubt":"Pièces manquantes, sommes en attente","approval":"Contrôle par la trésorerie, approbation statutaire des comptes","cap":"atelier.bilan"},
+    {"id":"planning","name":"Planning","owner":"Présidence · coordination","source":"Agenda autorisé et disponibilités déclarées","result":"Proposer un ordre des interventions","doubt":"Horaires et disponibilités à reconfirmer","approval":"Accord des responsables humains concernés","cap":"atelier.programme"},
+    {"id":"decisions","name":"Décisions","owner":"Secrétariat et présidence","source":"Ordre du jour et délibérations communicables","result":"Préparer un projet de compte rendu","doubt":"Quorum et mandats non vérifiés","approval":"Relecture du secrétariat et de la présidence, vote réservé aux membres habilités","cap":"communication.draft_notice"},
+    {"id":"archives","name":"Mémoire","owner":"Secrétariat · archives","source":"Pièces approuvées à archiver","result":"Préparer un inventaire daté","doubt":"Durées de conservation et intégrité à contrôler","approval":"Visa du responsable des archives","cap":"souvenirs.log_event"},
+    {"id":"accueil","name":"Accueil","owner":"Responsable de l’accueil","source":"Plan d’accès public et consignes validées","result":"Préparer une fiche d’accueil","doubt":"Horaires d’ouverture à confirmer","approval":"Relecture par la coordination","cap":"atelier.fiche","extra":true},
+    {"id":"adhesions","name":"Adhésions","owner":"Secrétariat","source":"Règles d’adhésion communiquées","result":"Préparer les étapes d’une adhésion","doubt":"Éligibilité non contrôlée","approval":"Décision humaine selon les statuts","cap":"atelier.sequence","extra":true},
+    {"id":"benevolat","name":"Bénévolat","owner":"Responsable de commission","source":"Missions et créneaux expressément partagés","result":"Proposer une répartition des activités","doubt":"Disponibilités non garanties","approval":"Accord individuel des bénévoles","cap":"atelier.programme","extra":true},
+    {"id":"partenariats","name":"Partenariats","owner":"Présidence","source":"Fiches et compétences publiées avec accord","result":"Repérer les compétences utiles","doubt":"Disponibilité et conventions à confirmer","approval":"Examen humain du mandat et de la convention","cap":"atelier.annuaire","extra":true},
+    {"id":"communication","name":"Communication","owner":"Secrétariat","source":"Informations autorisées pour publication","result":"Rédiger un projet d’annonce, sans diffusion","doubt":"Accords de diffusion à obtenir","approval":"Bon à diffuser humain","cap":"communication.draft_notice","extra":true},
+    {"id":"creation","name":"Création","owner":"Responsable de commission","source":"Textes et visuels dont les droits sont établis","result":"Composer une maquette","doubt":"Droits de reproduction à revérifier","approval":"Validation éditoriale humaine","cap":"atelier.visuel","extra":true},
+    {"id":"accessibilite","name":"Accessibilité","owner":"Référent accessibilité","source":"Plans autorisés et parcours publics","result":"Établir une liste de points d’attention","doubt":"Accès réel non inspecté","approval":"Vérification humaine sur place","cap":"logistique.check_dependencies","extra":true},
+    {"id":"confidentialite","name":"Confidentialité","owner":"Référent confidentialité","source":"Règles de partage approuvées, sans le contenu des dossiers","result":"Relever les autorisations à revoir","doubt":"Portée des consentements à confirmer","approval":"Décision du responsable du traitement","cap":"securite.audit_gates","extra":true}
+  ],
+  "example":{"day":"2027-06-26","place":"Mont Noir","guests":80,"budget":25000,"planning":"Cérémonie puis vin d’honneur","providers":"Traiteur et photographe à confirmer","decisions":"Comparer les options musicales","backup":"Vérifier la salle de repli"}
+}

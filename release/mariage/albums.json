@@ -1,0 +1,10 @@
+[
+  {"album":"mont-noir","position":1,"asset":"/mariage/mont-noir.webp","description":"Façade du domaine et jardin de cérémonie au soleil de juin"},
+  {"album":"mont-noir","position":2,"asset":"/mariage/verriere.webp","description":"Tables de réception dressées sous la verrière"},
+  {"album":"mont-noir","position":3,"asset":"/mariage/bouquet.webp","description":"Bouquet blanc et rubans de soie devant le jardin"},
+  {"album":"mont-noir","position":4,"asset":"/identites/couple.webp","description":"Portrait du couple de démonstration"},
+  {"album":"provence","position":1,"asset":"/mariage/provence-gallery-main.webp","description":"Domaine provençal entouré de jardins"},
+  {"album":"provence","position":2,"asset":"/mariage/provence-ceremony.webp","description":"Cérémonie dans un domaine"},
+  {"album":"provence","position":3,"asset":"/mariage/provence-garden.webp","description":"Allée de jardin en Provence"},
+  {"album":"provence","position":4,"asset":"/mariage/provence-reception.webp","description":"Réception sous les arbres"}
+]

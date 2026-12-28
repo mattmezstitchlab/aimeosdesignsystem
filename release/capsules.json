@@ -1,0 +1,254 @@
+[
+  {
+    "id": "sax",
+    "position": 1,
+    "name": "Matt Mez Sax",
+    "profile": {
+      "kind": "professionnelle",
+      "role": "Saxophoniste",
+      "sheet": "Fiche de scène fictive · saxophone : entrée XLR et espace de jeu dégagé.",
+      "terms": "Exemple : horaires, amplification et répétition à confirmer ensemble.",
+      "method": "",
+      "offers": [
+        {
+          "at": 975,
+          "id": "vin",
+          "name": "Vin d’honneur",
+          "needs": "Prise secteur, entrée micro et 20 minutes de balance avant le cocktail.",
+          "price": 650,
+          "moment": "e5",
+          "duration": 60,
+          "repertoire": "Jazz et bossa nova · sélection de démonstration"
+        },
+        {
+          "at": 1350,
+          "id": "soir",
+          "name": "Soirée",
+          "needs": "Retour de scène, entrée sur la console du DJ et répétition du raccord.",
+          "price": 850,
+          "moment": "e8",
+          "duration": 45,
+          "repertoire": "Sax sur les titres du DJ · sélection de démonstration"
+        }
+      ],
+      "contact": "sax@example.invalid",
+      "publish": [
+        "budget",
+        "planning",
+        "musique",
+        "logistique",
+        "contrats",
+        "prestataires"
+      ],
+      "talents": [
+        "Saxophone",
+        "Musique live",
+        "Direction artistique",
+        "Design",
+        "Photographie",
+        "Vidéo",
+        "Organisation événementielle"
+      ],
+      "reference": "Saxophone en direct · vin d’honneur et soirée. Fiche de démonstration, pas un devis.",
+      "resources": "",
+      "objectives": "",
+      "constraints": "",
+      "availability": "Non vérifiée. Ces créneaux sont des hypothèses."
+    }
+  },
+  {
+    "id": "dj",
+    "position": 2,
+    "name": "DJ Léa",
+    "profile": {
+      "kind": "professionnelle",
+      "role": "DJ · soirée",
+      "sheet": "Exemple de fiche son · installation avant l’arrivée des invités.",
+      "terms": "Démo : arrêt de la musique à la limite fixée par le lieu.",
+      "method": "",
+      "offers": [
+        {
+          "at": 1320,
+          "id": "set",
+          "name": "Soirée dansante",
+          "needs": "Console, deux enceintes et validation du raccord avec le saxophone.",
+          "price": 1850,
+          "moment": "e8",
+          "duration": 180,
+          "repertoire": "Première danse & soirée club"
+        }
+      ],
+      "contact": "Léa V.",
+      "publish": [
+        "planning",
+        "budget",
+        "contrats",
+        "logistique",
+        "musique",
+        "prestataires"
+      ],
+      "talents": [
+        "Musique"
+      ],
+      "reference": "DJ du programme de Camille et Gabriel. Le tarif affiché correspond au forfait de démonstration Trio Horizon & DJ Léa.",
+      "resources": "",
+      "objectives": "",
+      "constraints": "",
+      "availability": "À confirmer. Aucune réservation."
+    }
+  },
+  {
+    "id": "traiteur",
+    "position": 3,
+    "name": "Maison Verrier",
+    "profile": {
+      "kind": "professionnelle",
+      "role": "Traiteur",
+      "sheet": "Exemple · menu et contraintes alimentaires à vérifier avec le traiteur.",
+      "terms": "Hypothèse : toute modification des couverts doit être validée avant le service.",
+      "method": "",
+      "offers": [
+        {
+          "at": 1140,
+          "id": "menu",
+          "name": "Dîner",
+          "needs": "Accès aux cuisines et plan de salle avant le service.",
+          "price": 145,
+          "moment": "e7",
+          "duration": 120,
+          "perGuest": true,
+          "repertoire": ""
+        }
+      ],
+      "contact": "Chef Verrier",
+      "publish": [
+        "budget",
+        "planning",
+        "logistique",
+        "contrats",
+        "prestataires"
+      ],
+      "talents": [],
+      "reference": "Formule au nombre de réponses confirmées. Tarif du projet de démonstration.",
+      "resources": "",
+      "objectives": "",
+      "constraints": "",
+      "availability": "À confirmer auprès du traiteur."
+    }
+  },
+  {
+    "id": "photo",
+    "position": 4,
+    "name": "Atelier Lumière",
+    "profile": {
+      "kind": "professionnelle",
+      "role": "Photographe",
+      "sheet": "Fiche fictive · planifier les portraits entre le cocktail et le dîner.",
+      "terms": "Exemple : vérifier les autorisations des personnes photographiées.",
+      "method": "",
+      "offers": [
+        {
+          "at": 1080,
+          "id": "portraits",
+          "name": "Portraits du couple",
+          "needs": "Repérage et espace couvert à prévoir en cas de pluie.",
+          "price": 2400,
+          "moment": "e6",
+          "duration": 30,
+          "repertoire": ""
+        }
+      ],
+      "contact": "Clara N.",
+      "publish": [
+        "budget",
+        "planning",
+        "logistique",
+        "contrats",
+        "prestataires"
+      ],
+      "talents": [
+        "Photographie"
+      ],
+      "reference": "Séance photo de démonstration. Tarif de l’ensemble photo et film du projet.",
+      "resources": "",
+      "objectives": "",
+      "constraints": "",
+      "availability": "Non confirmée."
+    }
+  },
+  {
+    "id": "fleurs",
+    "position": 5,
+    "name": "Herbier Sauvage",
+    "profile": {
+      "kind": "professionnelle",
+      "role": "Fleuriste",
+      "sheet": "Fiche fictive · accès avant la mise en place du mobilier.",
+      "terms": "Exemple : choix des fleurs à valider selon la saison.",
+      "method": "",
+      "offers": [
+        {
+          "at": 615,
+          "id": "decor",
+          "name": "Décoration florale",
+          "needs": "Accès à la salle, point d’eau et zone de déchargement.",
+          "price": 2150,
+          "moment": "e1",
+          "duration": 90,
+          "repertoire": ""
+        }
+      ],
+      "contact": "Amélie P.",
+      "publish": [
+        "budget",
+        "planning",
+        "logistique",
+        "contrats",
+        "prestataires"
+      ],
+      "talents": [],
+      "reference": "Scénographie florale de la démonstration.",
+      "resources": "",
+      "objectives": "",
+      "constraints": "",
+      "availability": "Non confirmée."
+    }
+  },
+  {
+    "id": "lieu",
+    "position": 6,
+    "name": "Domaine du Mont Noir",
+    "profile": {
+      "kind": "professionnelle",
+      "role": "Lieu de réception",
+      "sheet": "Exemple de fiche d’accueil · Orangerie, terrasse et point de rendez-vous des navettes.",
+      "terms": "Scénario de démonstration : fin de soirée à 01 h 30 au plus tard.",
+      "method": "",
+      "offers": [
+        {
+          "at": 540,
+          "id": "salle",
+          "name": "Mise à disposition",
+          "needs": "Vérifier les accès, la capacité et les conditions de repli à couvert.",
+          "price": 5800,
+          "duration": 990,
+          "repertoire": ""
+        }
+      ],
+      "contact": "M. Delacroix",
+      "publish": [
+        "budget",
+        "planning",
+        "logistique",
+        "contrats",
+        "prestataires"
+      ],
+      "talents": [],
+      "reference": "Site de la réception de Camille et Gabriel · exemple.",
+      "resources": "",
+      "objectives": "",
+      "constraints": "",
+      "availability": "À confirmer avec le lieu."
+    }
+  }
+]

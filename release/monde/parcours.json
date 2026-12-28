@@ -1,0 +1,202 @@
+{
+  "title": "De Comines à AIME®",
+  "quote": "« Avant de concevoir une intelligence capable de relier les talents, j’ai consacré une partie de ma vie à les réunir. »",
+  "photo": "/identites/matt-mez-parcours.webp",
+  "alt": "Matt Mez, saxophone à la main, photographié par Anthony Pestel",
+  "credit": "Anthony Pestel",
+  "roles": "Saxophoniste, graphiste, directeur artistique et concepteur UX/UI",
+  "proofs": {
+    "ref1": {
+      "label": "Copains d’avant",
+      "url": "https://copainsdavant.linternaute.com/p/matthieu-lecointre-2942557",
+      "consulted": null
+    },
+    "ref2": {
+      "label": "Partyflock",
+      "url": "https://partyflock.nl/artist/96098/biography",
+      "consulted": null
+    },
+    "ref3": {
+      "label": "Bandsintown",
+      "url": "https://www.bandsintown.com/fr/a/2262793/past-events",
+      "consulted": null
+    },
+    "ref4": {
+      "label": "Lille La Nuit",
+      "url": "https://www.lillelanuit.com/agenda/concerts/boatpeople-music-band/",
+      "consulted": null
+    },
+    "ref5": {
+      "label": "Interview de Boatpeople · Zougla, 18 août 2017",
+      "url": "https://www.zougla.gr/politismos/mousiki-politismos/sinentefksi-me-tin-pio-gnosti-mpanta-tou-galikou-vora-boatpeople-music-band/amp/",
+      "consulted": null
+    },
+    "ref6": {
+      "label": "Témoignage · BELIVE Fashion Show",
+      "url": "https://www.tumgik.com/sky-abyss",
+      "consulted": null
+    },
+    "ref7": {
+      "label": "Apple Music",
+      "url": "https://music.apple.com/us/artist/matt-mez-sax/1732262844",
+      "consulted": null
+    }
+  },
+  "events": [
+    {
+      "date": "1985 – 1999",
+      "title": "Grandir à Comines",
+      "story": "À Comines, j’ai fréquenté l’école de l’Enfant-Jésus puis le collège Saint-Joseph. C’est ici que commence mon parcours.",
+      "origin": "Biographie",
+      "refs": [
+        "ref1"
+      ],
+      "place": "Comines",
+      "groups": "École de l’Enfant-Jésus, Collège Saint-Joseph"
+    },
+    {
+      "date": "Vers 12 ans",
+      "title": "Un son dans la cuisine",
+      "story": "Chez mes parents, j’entends Candy Dulfer à la radio. Je ne connais pas encore le nom de cet instrument, mais je sais déjà que je veux retrouver ce son. J’apprendrai le saxophone en autodidacte.",
+      "origin": "Biographie",
+      "refs": [
+        "ref2"
+      ],
+      "skills": "Saxophone"
+    },
+    {
+      "date": "1999",
+      "title": "Ma première exposition",
+      "story": "Je présente mes premières créations au public. La musique et les arts visuels vont désormais avancer ensemble.",
+      "origin": "Récit personnel",
+      "refs": [],
+      "work": "Première exposition"
+    },
+    {
+      "date": "2000 – 2005",
+      "title": "Le graphisme à Saint-Luc",
+      "story": "À l’Institut Saint-Luc de Tournai, en Belgique, je me forme aux arts graphiques et j’obtiens mon diplôme supérieur en graphisme.",
+      "origin": "Biographie",
+      "refs": [
+        "ref3"
+      ],
+      "place": "Tournai, Belgique",
+      "groups": "Institut Saint-Luc",
+      "skills": "Graphisme",
+      "work": "Diplôme supérieur en graphisme"
+    },
+    {
+      "date": "À Saint-Luc",
+      "title": "Relier les générations",
+      "story": "Pour mon mémoire, je choisis la question de la transmission entre générations. Aujourd’hui, je la retrouve dans AIME® chaque fois que je réfléchis à la manière de préserver et de partager une histoire.",
+      "origin": "Récit personnel",
+      "refs": [],
+      "work": "Mémoire sur la transmission entre générations"
+    },
+    {
+      "date": "2004",
+      "title": "New York, le jazz et l’image",
+      "story": "Un documentaire sur le jazz et l’art à New York nourrit mon envie de découvrir la ville. J’y retournerai à plusieurs reprises.",
+      "origin": "Biographie",
+      "refs": [
+        "ref2"
+      ],
+      "place": "New York"
+    },
+    {
+      "date": "Des études à la scène",
+      "title": "Les premières formations",
+      "story": "Je joue du reggae avec Yalla, puis je rejoins SKEIL grâce à une rencontre à l’école. En 2009, je quitte Tournai pour Lille. Suivent U-Band, Chancellor and the Bamara et les collaborations avec des DJ.",
+      "origin": "Biographie",
+      "refs": [
+        "ref2"
+      ],
+      "place": "Tournai, Lille",
+      "groups": "Yalla, SKEIL, U-Band, Chancellor and the Bamara",
+      "skills": "Saxophone",
+      "services": "Musique avec DJ"
+    },
+    {
+      "date": "13 février 2015",
+      "title": "Matt Mez Sax et Boatpeople",
+      "story": "À la Ferme du Forest, à Bondues, l’affiche nous réunit avec Arnaud Dercy aux platines, du piano, du chant et mon saxophone.",
+      "origin": "Publication",
+      "refs": [
+        "ref4"
+      ],
+      "place": "Ferme du Forest, Bondues",
+      "people": "Arnaud Dercy",
+      "groups": "Boatpeople",
+      "skills": "Saxophone",
+      "work": "Concert",
+      "services": "Saxophone avec DJ"
+    },
+    {
+      "date": "2015 – 2017",
+      "title": "BELIVE, pour les enfants hospitalisés",
+      "story": "Avec Arnaud Boatpeople, nous avons cofondé BELIVE. J’en ai assuré la présidence. Aux Salons Caquant, concerts, ateliers et défilé ont réuni des artistes autour d’une cause commune, soutenir les animations auprès des enfants hospitalisés.",
+      "origin": "Publication",
+      "refs": [
+        "ref5",
+        "ref6"
+      ],
+      "place": "Salons Caquant",
+      "people": "Arnaud Boatpeople",
+      "groups": "BELIVE",
+      "work": "Concerts, ateliers, défilé pour les enfants hospitalisés"
+    },
+    {
+      "date": "2018 et 2019",
+      "title": "Deux distinctions Zankyou",
+      "story": "Mon travail de saxophoniste auprès des mariés est distingué deux années de suite aux Zankyou International Wedding Awards.",
+      "origin": "Publication",
+      "refs": [
+        "fiche:scenes"
+      ],
+      "awards": "Zankyou International Wedding Awards",
+      "skills": "Saxophone",
+      "services": "Saxophone de mariage"
+    },
+    {
+      "date": "Avril 2020",
+      "title": "Un concert pour mes voisins",
+      "story": "Pendant le confinement, je descends jouer dans une rue de Lille. Un voisin raconte comment, l’espace de quelques morceaux, des habitants qui se connaissaient à peine se sont retrouvés.",
+      "origin": "Publication",
+      "refs": [
+        "fiche:lille"
+      ],
+      "place": "Lille",
+      "skills": "Saxophone",
+      "work": "Concert de quartier"
+    },
+    {
+      "date": "2025",
+      "title": "Du saxophone au disque",
+      "story": "Mes enregistrements réunissent reprises, collaborations et compositions. Parmi eux, Une Simple Histoire avec Nils Andreas et les onze titres de Rhapsodie du Sacré-Cœur – La danse du ciel.",
+      "origin": "Publication",
+      "refs": [
+        "ref7"
+      ],
+      "people": "Nils Andreas",
+      "skills": "Saxophone, Composition",
+      "work": "Une Simple Histoire, Rhapsodie du Sacré-Cœur – La danse du ciel"
+    },
+    {
+      "date": "2025",
+      "title": "La naissance de LE MONDE AIME",
+      "story": "Je fonde l’association LE MONDE AIME pour réunir musique, création et ateliers entre générations. J’en assure la présidence.",
+      "origin": "Récit personnel",
+      "refs": [],
+      "groups": "LE MONDE AIME",
+      "work": "Création de l’association"
+    },
+    {
+      "date": "2026",
+      "title": "Une capsule pour relier les talents",
+      "story": "En concevant AIME®, je reviens à une question rencontrée sur scène et dans la vie associative. Comment réunir les bonnes personnes au bon moment, tout en laissant chacun décider de ce qu’il souhaite partager ?",
+      "origin": "Récit personnel",
+      "refs": [],
+      "work": "Conception d’AIME®"
+    }
+  ]
+}

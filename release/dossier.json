@@ -1,0 +1,427 @@
+[
+  {
+    "id": "flux",
+    "position": 1,
+    "groupe": "Architecture",
+    "nom": "Connexions CIRCLE +",
+    "titre": "Les connexions CIRCLE +",
+    "statut": "essai",
+    "texte": "Choisissez une capsule pour suivre le trajet de ses informations jusqu’aux outils concernés.",
+    "gestes": [
+      "Convergence · La capsule rejoint le cœur CIRCLE + avec les seuls champs autorisés.",
+      "Distribution · Le cœur dirige chaque information vers les outils qui en ont besoin."
+    ],
+    "limite": "Un créneau photo peut apparaître dans Souvenirs sans transmettre de photo.",
+    "source": "docs/DESIGN-SYSTEM.md · src/design-system/Dial.tsx",
+    "controle": "Sur la planche interactive, retirer Horaires au photographe : Souvenirs disparaît. Retirer tous les champs : aucune distribution. Aucun accord n’est créé."
+  },
+  {
+    "id": "capsule",
+    "position": 2,
+    "groupe": "Architecture",
+    "nom": "Capsule AI + ME",
+    "titre": "Une capsule, trois commandes",
+    "statut": "local",
+    "texte": "ME garde ce que vous renseignez. AI présente ce que vous proposez. Le + organise les collaborations.",
+    "gestes": [
+      "Lire la face · Sélectionnez AI, le + ou ME. Le trait actif repère la commande. Le diamètre D du cœur sert de référence.",
+      "Examiner le cœur · Dans la planche interactive, choisissez Éclaté puis Trois quarts. Comparez les anneaux, le fond et la rosace.",
+      "Passer à l’usage · Dans Ma capsule, choisissez Mes cercles pour ouvrir les fonctions correspondantes."
+    ],
+    "limite": "Le volume ne comprend que cinq pièces du cœur. Le + de façade, les boîtiers et le bracelet ne sont pas des volumes fabriqués.",
+    "source": "docs/DESIGN-SYSTEM.md · src/pages/Studio.tsx",
+    "controle": "En vue de profil, ne pas dessiner un boîtier AI ou ME manquant. La vue de face reste disponible en 2D."
+  },
+  {
+    "id": "couches",
+    "position": 3,
+    "groupe": "Architecture",
+    "nom": "Couches et Prisme",
+    "titre": "Déployer les couches",
+    "statut": "local",
+    "texte": "Une couche donne accès à une même information sous un angle précis. Elle ne crée pas de copie.",
+    "gestes": [
+      "Explorer · Déployez les trois piles avec le curseur. Sélectionnez une tranche ou utilisez la nomenclature de la planche.",
+      "Relier · Dans Mes cercles, ouvrez le Prisme. Suivez Besoin, Capacités, Sources puis Décisions. Repérez les sources absentes.",
+      "Décider · La simulation reste un essai. Enregistrer un modèle ne retient pas les valeurs testées."
+    ],
+    "limite": "Une association entre deux couches conserve des clés, pas les valeurs ni un droit de lecture.",
+    "source": "src/capsules/Prism.tsx · src/atelier/prism.ts · README.md",
+    "controle": "Les 16 clés se répartissent entre AI, + et ME. Replier et rouvrir ne doit ni dupliquer les valeurs ni changer les partages."
+  },
+  {
+    "id": "cadran",
+    "position": 4,
+    "groupe": "Architecture",
+    "nom": "Cadran et instruments",
+    "titre": "Lire le cadran",
+    "statut": "local",
+    "texte": "Les douze instruments du mariage partagent une couronne de 24 heures. L’outil du haut est le Calendrier.",
+    "gestes": [
+      "Choisir · Touchez un pictogramme ou utilisez les flèches puis Entrée. Le tracé signale l’outil sélectionné.",
+      "Lire le temps · Un pas vaut dix minutes. Deux instruments sont espacés de 30°, deux heures de 30° également.",
+      "Comparer · Sur la planche, masquez les axes, faites varier l’heure ou simulez un flux. Dans le projet, ouvrez un outil pour agir."
+    ],
+    "limite": "Les aiguilles du dessin sont une démonstration. Les déplacer ne change pas le programme.",
+    "source": "src/components/ToolIcon.tsx · docs/DESIGN-SYSTEM.md",
+    "controle": "Vérifier 12 positions à 30°, 144 graduations, un tour de l’aiguille courte en 24 h et le même ordre au clavier."
+  },
+  {
+    "id": "rosace",
+    "position": 5,
+    "groupe": "Architecture",
+    "nom": "Rosace tissée",
+    "titre": "La rosace et le point zéro",
+    "statut": "local",
+    "texte": "La rosace repère le centre commun. Le + de la capsule est une commande ; le tissage est un dessin.",
+    "gestes": [
+      "Observer · Le motif officiel répète 40 cercles décalés de 9°. Chaque centre se déplace sur la même orbite.",
+      "Décomposer · Dans le laboratoire, isolez un fil et déplacez son repère. Revenez à l’ensemble pour suivre le tissage.",
+      "Distinguer · Sur le tableau, la petite rosace ouvre la simulation. La demande de dossier « Point zéro » reste une démarche séparée."
+    ],
+    "limite": "Les cercles ne représentent ni quarante agents ni quarante autorisations.",
+    "source": "docs/DESIGN-SYSTEM.md · src/design-system/Graphic.tsx",
+    "controle": "Vérifier le rayon de 78 et l’orbite de 30 dans le repère du SVG, sans conversion en millimètres."
+  },
+  {
+    "id": "navigation",
+    "position": 6,
+    "groupe": "Utiliser le site",
+    "nom": "Se repérer",
+    "titre": "Quelle vue choisir ?",
+    "statut": "local",
+    "texte": "À l’accueil, choisissez un cercle AI, + ou ME ou dépliez ses couches dans Mon parcours pour travailler directement dans votre capsule.",
+    "gestes": [
+      "Configurer · Votre progression compte les repères enregistrés et non les pages visitées. Ouvrez le pourcentage pour voir le détail. Tout est facultatif.",
+      "Agir · Mes projets crée ou reprend un espace. Mon calendrier et Sauvegarde utilisent la sélection affichée. Nouvelle intention retrouve la préparation par une phrase.",
+      "Apprendre · Aide et exemples donne accès aux 14 chapitres et 20 exemples de Découvrir, au manuel personnel et au dossier du Design System."
+    ],
+    "limite": "Données propres à ce navigateur. Les simulations et les données de démonstration ne font pas progresser le parcours.",
+    "source": "src/App.tsx · src/guide/Usage.tsx · src/guide/usage.ts · src/guide/Actions.tsx · src/guide/CirclesPlan.tsx · src/intention/Home.tsx · src/components/SiteMenu.tsx · src/guide/Walkthrough.tsx · src/pages/Guide.tsx",
+    "controle": "Ouvrir puis fermer le menu avec Échap, retrouver le déclencheur, et vérifier les accès à 375 px. Conserver les anciennes adresses et le retour du navigateur."
+  },
+  {
+    "id": "tableau",
+    "position": 7,
+    "groupe": "Utiliser le site",
+    "nom": "Tableau de bord",
+    "titre": "Piloter le mariage",
+    "statut": "local",
+    "texte": "Dans Mon parcours, choisissez « Mariage guidé » pour découvrir les quatre étapes avec Camille et Gabriel. La démo reste séparée de vos mariages.",
+    "gestes": [
+      "Commencer · Vérifiez les prénoms, la date et le lieu. Saisissez les réponses des invités et des prestataires. Le bilan donne accès aux tables, au budget et au jour J.",
+      "Suivre · Budget distingue prévision, engagement et paiement. Organisation donne le responsable et les prérequis. Décisions garde les options à relire.",
+      "Approfondir · Mémoire réunit le dossier et le journal. Équipe AIME propose quatre lectures des mêmes données. Passez au cadran pour le détail."
+    ],
+    "limite": "Réponses saisies sur cet appareil, sans envoi d’invitations, réservation ni paiement. Les acomptes sont compris dans l’engagé.",
+    "source": "docs/FUSION.md · src/wedding/brief/Steps.tsx · src/wedding/Instruments.tsx · src/wedding/brief/Board.tsx · src/wedding/brief/session.ts · src/wedding/brief/Sections.tsx",
+    "controle": "Ouvrir un poste de Budget, passer à l’instrument, revenir avec Tableau de bord dans le sélecteur de vues. Vérifier le poste, le brouillon et la révision."
+  },
+  {
+    "id": "espaces",
+    "position": 8,
+    "groupe": "Utiliser le site",
+    "nom": "Identité et espaces",
+    "titre": "Participer avec sa capsule",
+    "statut": "local",
+    "texte": "Une capsule personnelle peut participer à plusieurs espaces. Chacun conserve sa mémoire et ses propres accords.",
+    "gestes": [
+      "Créer · Menu → Choisir un espace. Sélectionnez l’identité personnelle ou créez un espace pour un collectif.",
+      "Préparer · Complétez ME, ses compétences et ses préférences. Activez dans AI les compétences, prestations et tarifs à proposer.",
+      "Participer · Dans le + du collectif, choisissez Participer avec ma capsule. Relisez le rôle, les champs autorisés et la version avant de confirmer."
+    ],
+    "limite": "Un accord local n’est pas une réservation. Aucune fusion n’est effectuée sur la seule ressemblance de deux noms.",
+    "source": "src/capsules/Builder.tsx · src/capsules/Personal.tsx · src/capsules/Network.tsx · README.md",
+    "controle": "Changer d’espace et relire la participation de l’autre côté. Vérifier que les notes privées et les documents non choisis ne suivent pas."
+  },
+  {
+    "id": "jour-j",
+    "position": 9,
+    "groupe": "Utiliser le site",
+    "nom": "Jour J et horaires",
+    "titre": "Suivre une journée",
+    "statut": "local",
+    "texte": "Jour J rapproche les moments prévus, les retards simulés et les débuts que vous relevez réellement.",
+    "gestes": [
+      "Choisir un moment · Dans le mariage, ouvrez Jour J depuis le tableau ou le cadran. Sélectionnez un arc pour lire ses horaires et dépendances.",
+      "Essayer un retard · Comparez Prévu et Simulé. Les contraintes limitent le décalage aux moments dépendants.",
+      "Constater · Notez un début observé puis consultez Réel. Sans relevé, l’horaire reste prévu."
+    ],
+    "limite": "La lecture du cadran n’est pas un capteur. Le temps de la planche ne déclenche aucun événement réel.",
+    "source": "src/wedding/DayDial.tsx · src/wedding/local.ts · src/agentic/engine/temporalEngine.ts · docs/FUSION.md",
+    "controle": "Un retard ne déplace pas un horaire fixe. Un relevé réel est distinct de l’horaire convenu et du scénario simulé."
+  },
+  {
+    "id": "essais",
+    "position": 10,
+    "groupe": "Utiliser le site",
+    "nom": "Et si… et décisions",
+    "titre": "Comparer avant de décider",
+    "statut": "essai",
+    "texte": "Et si… calcule une variante sur copie. Déplacez le curseur pour comparer les repères du mariage de démonstration.",
+    "gestes": [
+      "Exprimer · Dans le tableau, ouvrez Et si… ou saisissez « Inviter 20 personnes de plus ». La cible est le nombre prévu, pas les confirmations.",
+      "Comparer · Lisez Avant et Après. Vérifiez la capacité, les postes variables et les dépendances dans le Prisme.",
+      "Arbitrer · Abandonnez l’essai ou relisez les conséquences avant de retenir dans le projet. Une révision périmée impose un nouveau calcul."
+    ],
+    "limite": "Une baisse du budget n’économise rien par elle-même. Seule une adoption autorisée modifie le projet.",
+    "source": "src/wedding/brief/engine.ts · src/wedding/brief/Try.tsx · src/wedding/brief/session.ts · docs/FUSION.md",
+    "controle": "Déplacer le curseur puis quitter sans retenir : la révision et les engagements du projet doivent rester inchangés."
+  },
+  {
+    "id": "atelier",
+    "position": 11,
+    "groupe": "Utiliser le site",
+    "nom": "Atelier métiers",
+    "titre": "De l’intention au fichier",
+    "statut": "local",
+    "texte": "L’Atelier assemble des capacités existantes. Un métier et une faculté sont deux façons de trouver une même opération.",
+    "gestes": [
+      "Décrire · Essayez « Créer 40 cartes A5 et leur fiche technique ». Précisez le métier, le format et les résultats souhaités.",
+      "Composer · Relisez la formule, les données manquantes et les moyens. Simulez avant de produire les fichiers.",
+      "Conserver · Téléchargez le résultat puis choisissez séparément de ranger une synthèse dans ME ou de garder une méthode privée."
+    ],
+    "limite": "Coûts et délais sont des estimations. Aucun fichier n’est envoyé à une machine, un imprimeur ou un prestataire.",
+    "source": "src/atelier/Atelier.tsx · src/atelier/production.ts · src/atelier/formules.ts · src/agentic/engine/axes.ts",
+    "controle": "Un même identifiant de capacité doit être retrouvé par ses deux axes. Une recette partagée ne doit pas divulguer le gabarit privé."
+  },
+  {
+    "id": "parcours",
+    "position": 12,
+    "groupe": "Utiliser le site",
+    "nom": "Mémoire vivante",
+    "titre": "Écrire son parcours",
+    "statut": "local",
+    "texte": "Un événement a une seule fiche. Parcours montre le récit ; Connexions en révèle les relations autorisées.",
+    "gestes": [
+      "Rédiger · Ouvrez Mémoire vivante, ajoutez un chapitre et attendez la sauvegarde du brouillon. Précisez date, provenance, pièces et crédits.",
+      "Choisir · Décidez séparément de la conservation, des liens et de la copie de lecture. Autorisez chaque média à reprendre.",
+      "Relire · Changez de vue sans perdre le chapitre. Parcourez le temps puis vérifiez l’aperçu avant de produire la copie."
+    ],
+    "limite": "L’aperçu n’est pas une publication en ligne. Une pièce jointe ne certifie pas à elle seule une compétence.",
+    "source": "docs/MEMOIRE.md · src/vivant/History.tsx · src/vivant/model.ts · src/vivant/exchange.ts · src/vivant/relations.ts",
+    "controle": "Archiver un chapitre ou retirer son lien et vérifier les deux vues. Les brouillons, documents privés et références internes doivent rester hors de la copie de lecture."
+  },
+  {
+    "id": "fiche",
+    "position": 13,
+    "groupe": "Utiliser le site",
+    "nom": "Fiche et fondateur",
+    "titre": "Lire une fiche prestataire",
+    "statut": "local",
+    "texte": "La fiche Matt Mez Sax relie le parcours de Matthieu Laurent Lecointre, ses prestations, les avis et les sources disponibles.",
+    "gestes": [
+      "Retrouver · Depuis Prestataires → Musique ou la recherche des talents, ouvrez la même fiche artiste.",
+      "Examiner · Parcourez les trois moments, les avis et leurs références. Ouvrez Parcours pour consulter les 14 récits de référence.",
+      "Comparer · Un prestataire différent peut être noté comme contact en attente. Vérifiez les champs proposés dans CIRCLE +."
+    ],
+    "limite": "Un récit, une publication citée et une preuve vérifiée sont distincts. Notes et disponibilités ne sont pas contrôlées en direct.",
+    "source": "docs/SOURCES.md · docs/MEMOIRE.md · src/monde/Profile.tsx · src/monde/data.ts",
+    "controle": "Les accès à l’artiste doivent pointer vers la référence sax, jamais un homonyme. Lire la fiche ne crée ni accord ni ligne budgétaire."
+  },
+  {
+    "id": "association",
+    "position": 14,
+    "groupe": "Utiliser le site",
+    "nom": "Association et Point zéro",
+    "titre": "Qui autorise le dossier ?",
+    "statut": "bloque",
+    "texte": "LE MONDE AIME présente une organisation proposée. Point zéro permet de relire une demande fictive, pas de la déposer.",
+    "gestes": [
+      "Explorer · Lisez les missions et les responsabilités proposées. Activer une fonction dans l’exercice n’attribue aucun poste.",
+      "Simuler · Ouvrez Point zéro. Choisissez la réponse attendue, corrigez le résumé fictif ou effacez-le.",
+      "Distinguer · Pour une remise réelle, il faudrait vérifier le compte, le projet et la présidence, puis faire autoriser, relire et valider la version."
+    ],
+    "limite": "Aucune boîte de réception active, aucun mandat, aucun dépôt réel. Ni un agent ni une formule ne peut accorder l’autorisation.",
+    "source": "docs/BILAN.md · src/monde/Request.tsx · src/agentic/engine/capabilities.ts · server/point-zero.mjs",
+    "controle": "Demander le dossier depuis le + ou l’Atelier doit conduire au même contrôle bloquant. Cocher un consentement dans l’essai ne suffit jamais."
+  },
+  {
+    "id": "projection",
+    "position": 15,
+    "groupe": "Utiliser le site",
+    "nom": "Projection et accès",
+    "titre": "Présenter sans exposer ME",
+    "statut": "local",
+    "texte": "Le plein écran est une présentation distincte de l’édition. Observer, Connexions et Jour J ne sont pas trois projets.",
+    "gestes": [
+      "Préparer · Dans Réglages, choisissez le contraste, le texte, le mouvement et la 2D si nécessaire. L’affichage n’étend pas les permissions.",
+      "Présenter · Passez en plein écran. Par défaut, les données d’exemple remplacent le contenu privé. Ne sélectionnez que les moments autorisés.",
+      "Revenir · Coupez le partage d’écran avant Échap ou Quitter le plein écran. L’éditeur privé revient."
+    ],
+    "limite": "Le masquage de présentation n’est pas un compte sécurisé. Une voix française locale est nécessaire pour la lecture vocale.",
+    "source": "src/presentation/Presenter.tsx · src/presentation/flows.ts · src/components/Common.tsx · README.md",
+    "controle": "Vérifier l’absence des formulaires privés dans le document projeté, puis la reprise de la saisie en quittant le plein écran."
+  },
+  {
+    "id": "sauvegarde",
+    "position": 16,
+    "groupe": "Utiliser le site",
+    "nom": "Sauvegarde et retour",
+    "titre": "Conserver une copie",
+    "statut": "local",
+    "texte": "Les projets résident sur ce navigateur. Sauvegardez chaque espace avant de changer d’appareil, de profil ou d’adresse du site.",
+    "gestes": [
+      "Exporter · Dans Sauvegarde et restauration, saisissez une phrase de huit caractères ou plus, puis exportez le .aime. Gardez la phrase à part.",
+      "Restaurer · Dans le profil de destination, ressaisissez la phrase puis sélectionnez l’archive. Contrôlez l’identité et le contenu de la copie.",
+      "Réautoriser · Vérifiez les liens, médias et horaires un par un. Conservez les originaux jusqu’à la fin du contrôle."
+    ],
+    "limite": "Pas de synchronisation ni de récupération de phrase. Un export JSON reste lisible en clair. Une seconde identité personnelle n’est pas autorisée.",
+    "source": "src/wedding/Controls.tsx · src/wedding/local.ts · src/wedding/brief/exchange.ts · docs/MIGRATION.md",
+    "controle": "Une archive mal formée ou une phrase incorrecte doit être refusée sans écrasement. La copie n’hérite pas automatiquement des partages."
+  },
+  {
+    "id": "fondations",
+    "position": 17,
+    "groupe": "Langage graphique",
+    "nom": "Traits et couleurs",
+    "titre": "Dessiner à l’encre noire",
+    "statut": "local",
+    "texte": "Sur papier blanc, chaque épaisseur signale un rôle. Une couleur révèle une activité, une sélection ou un lien.",
+    "gestes": [
+      "Comparer · Repérez la construction, le détail, le contour, le pictogramme, le trait principal et la sélection.",
+      "Éprouver · Sur la planche interactive, activez Monochrome puis Contraste renforcé. Relisez les repères sans vous appuyer sur la teinte.",
+      "Réutiliser · Exportez les variables CSS. Les valeurs sont exprimées en pixels d’interface et adaptées à la densité de l’écran."
+    ],
+    "limite": "Ce vocabulaire graphique reste une proposition du laboratoire, pas une nouvelle charte appliquée à toutes les pages.",
+    "source": "docs/DESIGN-SYSTEM.md · src/design-system/Graphic.tsx",
+    "controle": "En noir seul, les contours et les légendes doivent encore distinguer un instrument actif, son trajet et les autres instruments."
+  },
+  {
+    "id": "pictogrammes",
+    "position": 18,
+    "groupe": "Langage graphique",
+    "nom": "Pictogrammes",
+    "titre": "Identifier un outil",
+    "statut": "local",
+    "texte": "Le cadran, le tableau et le guide partagent les mêmes pictogrammes d’instruments. Le libellé précise leur fonction.",
+    "gestes": [
+      "Identifier · Ouvrez un signe pour retrouver son nom et son agent. Tables se reconnaît à ses quatre cercles.",
+      "Comparer · Dans le laboratoire, choisissez Tableau de bord, Cadran, Et si… ou Jour J pour voir les tailles d’épreuve.",
+      "Exporter · Contrôlez les axes et le double contour, puis exportez le dessin SVG."
+    ],
+    "limite": "Un même signe peut couvrir des usages différents. Le nom, l’état et le contexte doivent rester perceptibles au clavier.",
+    "source": "docs/DESIGN-SYSTEM.md · src/design-system/Ink.tsx · src/design-system/Graphic.tsx",
+    "controle": "Sous 43 px les petites graduations s’effacent, pas le second cercle. Le fichier doit garder la taille d’épreuve, pas le zoom d’écran."
+  },
+  {
+    "id": "agents",
+    "position": 19,
+    "groupe": "Système agentique",
+    "nom": "Agents",
+    "titre": "Douze agents, douze rôles",
+    "statut": "local",
+    "texte": "Un agent rassemble un rôle, des missions et des capacités. Le pictogramme ouvre sa fiche sans lancer d’action.",
+    "gestes": [
+      "Repérer · Choisissez l’instrument. Vérifiez son identifiant, son pilier et sa position horaire.",
+      "Suivre · Dans l’inspecteur, ouvrez une capacité puis lisez les conditions, les sorties et la permission.",
+      "Relier · Distinguez les dépendances déclarées du rôle des effets effectivement calculés sur une donnée."
+    ],
+    "limite": "Un agent n’est ni une personne ni un service autonome en ligne. Sa présence sur le cadran ne l’autorise pas à agir.",
+    "source": "src/agentic/engine/types.ts · docs/DESIGN-SYSTEM.md",
+    "controle": "Calendrier doit retrouver planning, Tables placement et Messages communication. Un changement de libellé ne renomme pas la clé de l’agent."
+  },
+  {
+    "id": "capacites",
+    "position": 20,
+    "groupe": "Système agentique",
+    "nom": "Capacités et permissions",
+    "titre": "Lire un contrat d’action",
+    "statut": "local",
+    "texte": "Le registre précise pour chaque capacité les entrées, les conditions, les sorties et les limites d’utilisation.",
+    "gestes": [
+      "Choisir · Sélectionnez une opération ou recherchez-la dans le laboratoire par agent, statut ou famille.",
+      "Contrôler · Opérationnel décrit une fonction du logiciel. Simulé produit une hypothèse. À connecter signifie que l’action externe manque.",
+      "Respecter · Vérifiez séparément la permission et la validation humaine. Une sortie disponible ne confère aucun droit supplémentaire."
+    ],
+    "limite": "Paiement, signature, envoi externe, fabrication et commande réels restent bloqués.",
+    "source": "docs/DESIGN-SYSTEM.md · src/design-system/Register.tsx",
+    "controle": "Croiser le statut de chaque opération avec sa permission. Ne jamais ajouter Point zéro ni la mémoire vivante comme étape automatique."
+  },
+  {
+    "id": "formules",
+    "position": 21,
+    "groupe": "Système agentique",
+    "nom": "Formules",
+    "titre": "Assembler une formule",
+    "statut": "essai",
+    "texte": "Une formule relie un déclencheur, des conditions et des étapes ordonnées. Chaque étape référence une capacité existante.",
+    "gestes": [
+      "Examiner · Sélectionnez un modèle. Lisez les opérations dans l’ordre et repérez les validations humaines.",
+      "Simuler · Ouvrez la planche puis Simuler le parcours. Comparez le résultat attendu, la règle de vérification et la politique de reprise.",
+      "Appliquer avec prudence · Les calculs locaux du projet et l’essai du laboratoire sont distincts. Une étape bloquée ne doit pas être contournée."
+    ],
+    "limite": "La simulation du laboratoire utilise une copie de démonstration. Elle ne met à jour ni le projet ni le compteur réel.",
+    "source": "docs/DESIGN-SYSTEM.md · src/wedding/Engines.tsx",
+    "controle": "Contrôler les dépendances d’étapes et les clés avant simulation. Deux scénarios partageant des opérations peuvent avoir des déclencheurs différents."
+  },
+  {
+    "id": "moteurs",
+    "position": 22,
+    "groupe": "Système agentique",
+    "nom": "Moteurs et dépendances",
+    "titre": "Quel moteur intervient ?",
+    "statut": "local",
+    "texte": "Les fonctions transverses réutilisent les agents existants. Leurs fiches décrivent un traitement, elles ne le déclenchent pas.",
+    "gestes": [
+      "Calculer · Les calculs établissent les montants. Le moteur temporel applique les contraintes. La mémoire collective suit les impacts d’une modification.",
+      "Explorer · Le jumeau compare des hypothèses. Convergence cherche des combinaisons. Genesis propose trois scénarios de départ.",
+      "Superviser · Autopilot prépare des ajustements soumis à validation. Synapse retrouve des expériences à revérifier."
+    ],
+    "limite": "Une recherche bornée ne garantit pas l’optimum. Aucun de ces moteurs ne donne mandat pour une opération externe.",
+    "source": "docs/DESIGN-SYSTEM.md · src/agentic/engine/calculations.ts · src/agentic/engine/temporalEngine.ts · src/agentic/engine/convergenceEngine.ts",
+    "controle": "Partir d’une fonction transverse, retrouver ses capacités et leurs agents dans les registres. Ne pas confondre l’évaluation d’un état et la recherche de solutions."
+  },
+  {
+    "id": "donnees",
+    "position": 23,
+    "groupe": "Système agentique",
+    "nom": "Données et protections",
+    "titre": "Une mémoire de référence",
+    "statut": "local",
+    "texte": "Les vues lisent le même projet local. Le registre public du guide ne lit ni ses valeurs ni ses pièces.",
+    "gestes": [
+      "Lire · Le projet est sélectionné par identifiant. CIRCLE + prépare des vues selon les champs autorisés. Les effets indirects ne recopient pas les fiches.",
+      "Vérifier · Avant d’écrire, contrôler la révision, les verrous, le mode de comparaison et les engagements signés ou payés.",
+      "Conserver · L’adoption et sa clé sont enregistrées une fois. Le journal explique une décision ; le relire ne la rejoue pas."
+    ],
+    "limite": "IndexedDB garde les projets en clair dans ce profil. Les verrous locaux ne remplacent pas une authentification multi-utilisateur.",
+    "source": "src/wedding/Workspace.tsx · src/wedding/local.ts · src/capsules/model.ts · src/agentic/engine/collectiveMemory.ts · AGENTS.md",
+    "controle": "Depuis deux onglets, refuser une écriture sur révision ancienne. Tester un retrait de droit, un doublon et une modification d’engagement protégé."
+  },
+  {
+    "id": "demande",
+    "position": 24,
+    "groupe": "Système agentique",
+    "nom": "Demande pour un agent IA",
+    "titre": "Préparer une demande IA",
+    "statut": "local",
+    "texte": "Décrivez une évolution à partir d’une planche ou d’une capacité du registre. Le navigateur prépare le texte sans service d’IA externe.",
+    "gestes": [
+      "Cadrer · Choisissez la planche, puis une capacité ou « Interface seule ». Formulez un résultat observable, sans nom ni donnée de projet.",
+      "Relire · Vérifiez les entrées, les sorties, les composants à réutiliser, les interdictions et les critères de test.",
+      "Transmettre vous-même · Copiez la demande ou téléchargez le Markdown. Joignez la référence JSON, jamais une sauvegarde personnelle."
+    ],
+    "limite": "Le texte est un modèle de conception. Il n’est ni envoyé ni exécuté. Un connecteur manquant doit rester signalé comme tel.",
+    "source": "AGENTS.md · src/guide/catalogue.ts · src/agentic/engine/capabilities.ts · docs/BILAN.md",
+    "controle": "Choisir une commande à connecter. La demande doit spécifier le blocage et les tests de refus. Le texte saisi ne doit jamais apparaître dans le JSON public."
+  },
+  {
+    "id": "audit",
+    "position": 25,
+    "groupe": "Système agentique",
+    "nom": "Vérifications et limites",
+    "titre": "Vérifier le système",
+    "statut": "local",
+    "texte": "Mariage guidé vérifié sous Chromium à 375 et 1 440 px, sur une démo intacte puis un mariage distinct. Les résultats ci-dessous sont ceux des tests locaux.",
+    "gestes": [
+      "Invités · Confirmer Tiphaine Aubert fait passer les présences de 72 à 73 et les repas de 10 440 à 10 585 € à 145 € par personne.",
+      "Prestataires · Confirmer Herbier Sauvage fait passer le total de 4 à 5 sur 6, sans nouvelle dépense. Le bilan reste identique après rechargement.",
+      "Vérifications · Placement, verrou des invités et séparation des mariages contrôlés. 19 accès du menu, 25 planches et PDF de 6 et 25 pages vérifiés.",
+      "Reproduire · Dans les sources, lancer npm test, npm run build puis npm run test:navigateur. Résultats détaillés dans docs/recette.txt."
+    ],
+    "limite": "Mobile émulé. Réponses simulées, sans envoi, réservation ni paiement. Appareils physiques, autres navigateurs, voix et impression papier non vérifiés.",
+    "source": "docs/recette.txt · docs/BILAN.md · tests/intention.py · tests/dossier.py · tools/audit.py",
+    "controle": "Les chemins du menu, la reprise du tableau, les permissions, les exports propres et l’impression nécessitent des essais distincts des contrôles de registre."
+  }
+]

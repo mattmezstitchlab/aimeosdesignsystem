@@ -1,0 +1,8 @@
+[
+  {"id":"music","position":1,"etat":"Avec Mariage","notice":"Préparez la musique des moments importants du mariage. AIME conserve les titres et les horaires, sans lire les fichiers audio.","nom":"Musique"},
+  {"id":"create","position":2,"etat":"Atelier métiers","notice":"Composez un visuel, adaptez son style et simulez la production. Le fichier SVG est éditable, sans validation de fabrication.","nom":"Créativité"},
+  {"id":"organize","position":3,"etat":"Avec Mariage","notice":"Organisation et Mariage relient le calendrier aux moments de votre journée. Le cadran avance par pas de dix minutes.","nom":"Organisation"},
+  {"id":"wedding","position":4,"etat":"12 outils","notice":"Mariage réunit douze outils. Vous validez chaque décision. Aucune réservation, signature, transaction ou invitation n’est envoyée par AIME.","nom":"Mariage"},
+  {"id":"lang","position":5,"etat":"Concept","notice":"Conservez vos textes en plusieurs langues dans ME. La traduction automatique n’est pas disponible.","nom":"Langues"},
+  {"id":"learn","position":6,"etat":"Concept","notice":"Gardez des notes sur ce que vous apprenez. Il n’y a pas de suivi automatique ni de qualification.","nom":"Apprentissage"}
+]

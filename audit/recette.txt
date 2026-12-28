@@ -1,0 +1,110 @@
+AIME® — Une seule capsule. Une infinité de possibilités.
+
+Édition locale · résultats de livraison
+Compilation : npm run build et npm run release réussis. Avertissements non bloquants : poids des modules et import du modèle des capsules.
+50 tests Node réussis, aucun échec ni test ignoré. 13 suites de parcours Chromium réussies sur le site compilé local.
+Reproduction dans le dossier extrait : npm ci ; npm run build ; npm test ; puis, avec Playwright Python et Chromium installés, python tests/parcours.py dist.
+Les contrôles visuels utilisent des tailles de fenêtre simulées, dont 375 px, une 3D logicielle et un passage sans WebGL. Contrôle des cibles des 16 couches aux deux limites de rotation : largeurs de 320, 375 et 1 280 px. Déploiement depuis ME, retour au centre et réouverture après rotation vérifiés avec mouvement actif. Le dessin officiel et les fichiers des moteurs sont identiques à l’édition précédente.
+Les disponibilités saisies sont déclaratives. Les messages, le mini-site et les contributions de démonstration ne sont ni envoyés ni publiés. Ces parcours testent le site autonome, sans appel aux API du portail.
+
+LIMITES ET VÉRIFICATIONS NON EXÉCUTÉES
+• La capsule personnelle et les espaces collectifs sont locaux au même profil et à la même origine de navigateur. Le signal entre onglets demande une relecture locale ; il ne synchronise ni les appareils ni les navigateurs. Le contrôle de révision ne constitue pas de l’édition collaborative simultanée. Le stockage IndexedDB est en clair, sans cloisonnement entre utilisateurs du même profil.
+• Les engagements validés sont des accords enregistrés dans ce navigateur. Pas de réservation, de vérification de disponibilité externe, de contrat signé numériquement, de paiement ni d’envoi. Les prix et créneaux du scénario sont fictifs. Les talents sont déclarés, non certifiés. La recherche rapproche des mots, pas des qualifications.
+• Les horaires et tarifs validés sont conservés dans l’accord ; une modification de ces termes exige une nouvelle validation. Les documents non choisis, les invités et les méthodes privées ne sont pas transmis. Les références de contact et de contenu peuvent être retirées. Un ajustement automatique est proposé pour une intervention reliée à un moment ; un créneau indépendant doit être réexaminé manuellement. Le contrôle interprojets porte sur des dates locales identifiables, pas sur un agenda externe ou plusieurs fuseaux.
+• Non testés : Safari, Firefox, appareils physiques, performances GPU réelles, lecture vocale à l’oreille, lecteurs d’écran, impression papier, très gros volumes, coupure en pleine écriture ou effacement du stockage. Pas d’audit de sécurité ou d’accessibilité, ni de recette interappareils. Lint global des sources historiques non exécuté. Les routes distantes facultatives du portail, la publication Cloudflare et les services externes ne sont pas couverts par cette recette.
+
+RÉSULTATS CHROMIUM
+
+chapitre-3 [1366, 1366, 768, 'Les bons outils, au bon moment.', 1]
+chapitre-4 [1366, 1366, 768, 'Tout est lié.', 0]
+chapitre-6 [1366, 1366, 768, 'Le jour J, profitez.', 1]
+chapitre-7 [1366, 1366, 768, 'La rencontre', 0]
+14 chapitres, animations, touches, défilement, plein écran, cadran 3D et calculs de 80 à 100 invités OK
+ingenierie [1440, 1440, 900, 'Modèle 3D', 1]
+Finitions, composition, états du dessin et du cœur, 5 caméras, cotes, GLB/STL/JSON OK
+Erreurs de la page : []
+placement [1400, 1400, 900, 'Tables', 0]
+Douze outils accessibles au clavier, 36 onglets, Détail et Jour J 144 OK
+Modifications, calculs, contrat signé, décisions, blocage croisé, notes, AI et journal OK
+Sauvegarde chiffrée, restauration, isolation, retrait et réactivation, 2D/3D et rechargement OK
+Genesis, jumeau (10), Convergence (3), Synapse, Autopilot et formule locale OK
+manuel [1440, 1440, 900, 'Mode d’emploi', 0]
+mobile-2d [375, 375, 812, 'Une seule capsule.', 0]
+mobile-jour-j [375, 375, 812, 'Jour J', 0]
+4 étapes du guide, 5 niveaux, impression, focus et mobile 375px OK
+Réception, horaires, préférences, validation, retour aux valeurs du projet et données partagées avec Studio OK
+Erreurs de la page : []
+Studio : ME seul, déploiement, repli, 16 couches indépendantes, rotation, liaison privée, retrait et retour à la capsule officielle OK
+Portrait, couple et logo sur mobile, persistance, autorisation et retrait, annuaire interactif et convergence par + sans écriture OK
+Erreurs de la page : []
+Six prestataires, talents, calculs saxophone, DJ, conflit, consentement, six sources, traiteur et déconnexion OK
+Identité unique, photo privée, deux espaces et rôles, tarifs, créneau et retrait des coordonnées entre onglets du même profil OK
+Vingt exemples accessibles, douze simulations interactives, consentement, incidence chiffrée, aucune écriture, passage au Jour J et à Et si… OK
+Jour J commun : 24 h, 144 graduations, lecture, zoom, couronnes, prévu/simulé/réel, persistance et dépendance personnalisée OK
+Erreurs de la page : []
+WebGL désactivé dans Chromium : repli 2D, +, calendrier et données intactes OK
+Erreurs sans WebGL : []
+
+RÉSULTATS NODE
+
+> vite-react-ts-fullstack@0.0.0 test
+> node --test scripts/run-fusion-tests.mjs tests/core.mjs src/lib/wedding/*.test.ts
+
+✔ mariage vierge: aucune donnée fictive, champs manquants signalés (18.484306ms)
+✔ Genesis produit trois scénarios sans appel distant (10.414222ms)
+✔ ajout puis annulation d’un invité, budget et placement recalculés (3.371955ms)
+✔ retard de cérémonie et indisponibilité prestataire restent des calculs locaux (33.340495ms)
+✔ autopilot ignore un second passage de la même clé (2.600029ms)
+✔ mémoire collective: une hypothèse distante ne remplace pas un fait validé (1.640684ms)
+✔ sans clé API le plan est déterministe et l’archive .aime se rouvre (80.120981ms)
+✔ each confirmed person has one seat and capacity holds (1.238777ms)
+✔ a date change does not move tasks (17.233516ms)
+✔ public programme hides backstage and escapes names (3.314075ms)
+✔ guest projection has no budget (0.518835ms)
+✔ import rejects a broken date (0.447632ms)
+✔ the frozen registry holds 1 024 unique colours (9.798068ms)
+✔ sixteen grid families draw (1.532419ms)
+✔ twenty-four official radials render (3.050187ms)
+✔ local vault is not an encrypted export (341.767043ms)
+✔ jour j keeps 144 graduations (8.869324ms)
+✔ visible names stay human (0.640202ms)
+✔ ME · le visuel reste privé par défaut, la visibilité se révoque sans copie dans l’accord (32.26015ms)
+✔ six fiches de démonstration, une capsule personnelle et cinq contextes collectifs, sans dotation fictive hors mariage (3.45864ms)
+✔ saxophone : deux créneaux sur copie, chevauchement DJ, effets et validation explicite (5.386842ms)
+✔ pas de doublon sur les cinq forfaits du pilote, repas sur réponses confirmées (2.201179ms)
+✔ mémoires distinctes, double autorisation et lecture des seules références choisies (3.118001ms)
+✔ accords locaux : verrou, séparation des exemples et conflit entre deux projets (6.09458ms)
+✔ le cadran du participant relit ses seuls créneaux par date sans copier les projets (3.71933ms)
+✔ CIRCLE + : les trois convergences distribuent uniquement les données utiles, sur copie (21.276651ms)
+✔ point zéro commun aux quatre types : ni partage implicite ni distribution en double (13.426754ms)
+✔ retour sélectif vers le traiteur et les intervenants, sans propagation des essais (10.029418ms)
+✔ horaire révisé : le retour vers la capsule concernée exige un nouvel accord (5.672288ms)
+✔ quatre capsules autonomes : identités stables, déclarations et mémoires séparées (2.917971ms)
+✔ trois collaborations et leur revalidation : une ligne par intervention, aucun doublon, retrait réversible (14.397ms)
+✔ changement de tarif du traiteur : 72 repas, aucune double dépense, prix validé protégé (2.650348ms)
+✔ identité du prestataire : un homonyme ne remplace ni les coordonnées ni les conditions d’un autre (2.117386ms)
+✔ décaler le bal prépare deux ajustements ciblés, sans déplacer le dîner ni les créneaux validés (12.669655ms)
+✔ heure manquante, doublon de sélection, chevauchement et limite du lieu bloquent l’accord (1.681044ms)
+✔ quatorze chapitres, sept familles et dix-huit exemples distincts en plus de la réception et de l’imprévu (3.259582ms)
+✔ Jour J · la rencontre passe au vrai cadran sans copier les données ni écrire un accord (12.721ms)
+✔ Jour J · les débuts constatés, les retards simulés et les rendez-vous convenus restent séparés (8.634962ms)
+✔ Jour J · passage de minuit, une intervention par formule et révocation des horaires (1.914436ms)
+✔ une identité, deux rôles, accords indépendants sans copie de la mémoire privée (4.383555ms)
+✔ Jour J · distinguer simultanéité, lien à un moment et dépendance du programme (1.785097ms)
+✔ invitations et tables · une réponse, un seul repas et son incidence sur les places et le budget (0.929766ms)
+✔ cagnotte et discours · calcul borné, décalage du bal, ni facture ni modification du programme (1.078276ms)
+✔ mini-site · seulement les titres et heures des moments validés, sur autorisation (0.390072ms)
+✔ réception : chaque repas, les tables et la marge sont calculés sur copie (4.22747ms)
+✔ le nom des outils conserve les identifiants et les liens des règles Wedding (0.407995ms)
+✔ registre et dépendance · désactivation sans mutation de la source (0.195624ms)
+✔ hypothèse du PDF via le moteur de calcul (0.356804ms)
+✔ le jumeau et Synapse ne changent pas les données réelles (27.848088ms)
+✔ sauvegarde et restauration isolées, contrôles de structure (1.238045ms)
+ℹ tests 50
+ℹ suites 0
+ℹ pass 50
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2659.384919
